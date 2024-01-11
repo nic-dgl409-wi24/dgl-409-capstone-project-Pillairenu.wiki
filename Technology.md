@@ -2,6 +2,8 @@ Welcome to the dgl-409-capstone-project-Pillairenu wiki!
 
 
 
-[AWS ACCOUNT FOR PORJECT](https://dgl409.rpillai.imgd.ca/)
+* [AWS Account](https://dgl409.rpillai.imgd.ca/)
+
+* [Trello Account](https://trello.com/u/renugopinath/boards)
 
 
