@@ -24,7 +24,7 @@ This project excites me because it offers me the opportunity to include creativi
 
 * Got the job.
 
-2. Josmi
+2.Josmi
 
 * Was their response organized? -Well organised,
 * Could you understand what they were saying? Yes, she is expertise as full stack engineer,
@@ -32,7 +32,8 @@ This project excites me because it offers me the opportunity to include creativi
 * What was missing from their response? Be more confident.
 * Were they honest about weaknesses? Yes
 
-3. Brad
+3.Brad
+
 Rather than saying you're good at things, it's better to point to places where you've demonstrated that skill.  This response goes a little too far that way.  The weakness was nice, in a human way (but don't hit that too hard).  Also don't be afraid to slow your delivery down a little bit.  Also, when signing off, it's worth doing so with a concluding statement such as "thank you for your consideration".
 
 4.Meet
@@ -49,11 +50,11 @@ Rather than saying you're good at things, it's better to point to places where y
 
 I love your confidence. I did feel you were confident in your content.  Your content was neat and clear. Your had pretty organized content and you covered almost all that the interview panel would need to know. I think to end of the content you were unsure of how to end the delivery which you might want to think about. You used “ummms” as fillers that felt like you missed something.
 
-6. Janelle
+6.Janelle
 
 You did a good job of explaining your skills and mentioning your background. I would like to hear about a project or projects that you worked on as well as more about your other soft skills. At one point you said “I think I am capable”, be careful to avoid saying that be assertive and say I am confident I can, be confident.  Good that you said you are open to learning.
 
-7. Aran
+7.Aran
 
 * Confidence was good at starting, but I felt like getting nervous in the end.
 * The explanation about the skills she has was clear and descriptive. What she can give to the project is clearly explained.
