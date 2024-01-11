@@ -62,3 +62,91 @@ You did a good job of explaining your skills and mentioning your background. I w
 * A descriptive explanation of her skills and how she can add them to a single project.
 * Well explained and well organized.
 * Hired!
+
+## Feedback Provided
+
+1.ARAN
+
+* Yes, he can be hired. He is confident and explained the skills, weaknesses. It was organized and understandable but used repetitive words. 
+* Front-end experience.
+* Also mentioned that he can do the back end and have skills in it.
+* Tools and programming language specified.
+* He already proved skill to us, but the interviewer doesn’t know about that. So, it’s better to explain something about the project. 
+* Explained the weakness.
+* He is confident.
+
+
+2.Janelle
+
+* Yes, Hired. Confident, good communication skill explained here interest and skills and aim. Sincere about her weakness.
+* Interested in Front end development.
+* Explained the skills. 
+* Have Eye contact. 
+* Confident.
+* Explained the projects in UI/UX.
+* She mentioned the courses she learned to acquire the skills. 
+* Explained the work she did.
+* Weakness in project management.
+* Strength explained. 
+* Can do teamwork.
+
+
+3.Josmi
+
+* Yes, hired. Explained everything. Explained the skills, weakness, experiences, constantly learning, interested in learning and apply new skills, confident.
+* Full stack developer
+* Experience mentioned.
+* Employers mentioned.
+* Mentioned her skills.
+* Open to learn skills.
+* Improve the skills.
+* She can do teamwork, accept other critiques. 
+* Explained the weakness.
+* Happy about the result in the project she made.
+* Confident.
+
+
+4.Meet
+
+* He was nervous. But he mentioned his skills and experience. 
+* Full stack developer.
+* Can collaborate with team.
+* Experience mentioned.
+* Can manage a team.
+* Project management skills.
+* Need to slow down a little bit.
+* Mentioned skills.
+* Not explained the project he did with skills he has.
+* Nervous.
+* Mentioned the weakness.
+
+
+5.Priya
+
+* Confident.
+* Good communication skills.
+* Mentioned experience.
+* Can manage team.
+* Clearly know the goal.
+* Designer.
+* Mentioned skills.
+* Noted backend skills.
+* Strength value to time.
+* Mentioned the weakness but assure that it won’t affect her work.
+* Know the project.
+* Have clear plan.
+* Project management skills.
+
+6.Sai
+
+* Explained projects.
+* Mentioned the skills.
+* Mentioned the skill he has in JavaScript.
+* confident
+* Good communication skills
+* Adaptable to changes.
+* Time constraints can be a weakness but confident to submit the work on time.
+
+
+
+
