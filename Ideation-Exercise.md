@@ -1,9 +1,15 @@
 [IDEATION EXERCISE.pdf](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/files/14014610/IDEATION.EXERCISE.pdf)
+
 First Jamboard
+
 ![Renu Jamboard](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/9e2e02be-aaa6-4b94-a5ed-c2a040fcacc2)
+
 Minimum Viable Product
+
 ![MVP-Jamboard](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/5f90afe0-5c08-439d-a8f1-f6bc91ed5850)
+
 Future Implementation
+
 ![Future Implementation-jamboard](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/d33cb560-d29b-46e2-92ad-1c65eef440ba)
 
 Objectives:
