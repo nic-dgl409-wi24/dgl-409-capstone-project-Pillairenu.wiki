@@ -127,7 +127,7 @@ Backend MVP Functionalities
 2.	Database Management: Implement CRUD operations for user, ride, and vehicle data management in MySQL, ensuring efficient data retrieval, updates, and deletions.
 3.	Payment and Booking Logic: Develop the backend logic to facilitate ride bookings, including fare calculations, fare splitting among passengers, and the application of loyalty points, ensuring a seamless transaction experience.
 
-Features and Testing Milestone Plan for RideConnect
+# Features and Testing Milestone Plan for RideConnect
 
 Additional Functionalities to Implement
 1.	Rating System:
@@ -144,7 +144,7 @@ Testing Plan
 •	User Interface Testing: Ensure the app's UI is intuitive and user-friendly across different devices and browsers.
 •	Usability Testing: Organize sessions with potential users to receive feedback on the app's usability and overall experience.
 
-Final Project Milestone Plan
+# Final Project Milestone Plan
 Revision and Completion of Pending Features
 •	Bug Fixing: Address and fix any issues identified during the testing phase.
 •	Feature Completion: Finalize any features that were not fully developed in the previous milestone.
@@ -155,7 +155,7 @@ Final Preparations
 •	Documentation: Update and finalize all documentation, including user manuals, technical documentation, and case study.
 •	Pre-Deployment Checklist: Go through a final pre-deployment checklist to ensure all aspects of the app are ready for launch, including security, performance, and functionality checks.
 
-Final Revision and Deployment Plan for RideConnect
+# Final Revision and Deployment Plan for RideConnect
 Final Revision Cycle
 •	Issue Resolution: Address any remaining minor issues or bugs that have been identified. This includes any last-minute adjustments or optimizations.
 •	Code and Feature Finalization: Ensure that all code is clean, well-documented, and that all features are working as intended without any glitches.
@@ -170,7 +170,7 @@ Post-Deployment Activities
 •	Feedback Monitoring: Continue to collect and analyze user feedback for post-launch improvements.
 •	Prepare the project for archiving, including documenting the development process and storing all relevant materials.
 •	Consider and plan for future updates, maintenance, and potential scalability of the app.
-Project Timeline
+# Project Timeline
 February (Weeks 1-4): MVP Plan for RideConnect
 Week 1: MVP Planning and Design Completion and Backend Setup 
 •	Detailing MVP functionalities and tech stack.
