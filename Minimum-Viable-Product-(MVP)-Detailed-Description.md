@@ -47,6 +47,13 @@ Features that could further improve the service and distinguish it from competit
 Features that are not essential for the initial version of the product and could potentially divert focus from the core functionalities:
 * Advanced Analytics for Users: Offering detailed environmental impact savings or ride-sharing behavior analytics. While beneficial for user engagement and promoting sustainable practices, this feature can be developed after establishing the core functionalities.
 
+
+
+
+
+
+
+
 # Wireframes
 
 ![home](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/4dcd99a9-a604-4594-abc6-98eb23e5a9f0)
