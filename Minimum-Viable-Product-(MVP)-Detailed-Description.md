@@ -41,5 +41,92 @@ Features that are not essential for the initial version of the product and could
 * Advanced Analytics for Users: Offering detailed environmental impact savings or ride-sharing behavior analytics. While beneficial for user engagement and promoting sustainable practices, this feature can be developed after establishing the core functionalities.
 
 
+# Data Model:
+### Entities and Attributes:
+
+### Users
+
+* UserID (Primary Key, PK)
+* Email
+* Password
+* FullName
+* PhoneNumber
+* UserType (Driver, Passenger)
+* DateJoined
+
+### Rides
+
+* RideID (PK)
+* DriverID (Foreign Key, FK to Users)
+* DepartureTime
+* DepartureLocation
+* ArrivalLocation
+* AvailableSeats
+* Status (Active, Completed, Cancelled)
+
+### Bookings
+
+* BookingID (PK)
+* RideID (FK to Rides)
+* PassengerID (FK to Users)
+* Status (Booked, Completed, Cancelled)
+* BookingTime
+
+### Payments
+
+* PaymentID (PK)
+* BookingID (FK to Bookings)
+* Amount
+* PaymentMethod
+* PaymentStatus (Paid, Pending, Failed)
+* PaymentTime
+
+### Vehicles
+
+* VehicleID (PK)
+* DriverID (FK to Users)
+* Make
+* Model
+* Year
+* LicensePlate
+* RegistrationDetails
+
+### Reviews
+
+* ReviewID (PK)
+* RideID (FK to Rides)
+* AuthorID (FK to Users, as reviewer)
+* SubjectID (FK to Users, as reviewee)
+* Rating
+* Comment
+* DatePosted
+
+### LoyaltyPoints
+
+* LoyaltyID (PK)
+* UserID (FK to Users)
+* PointsEarned
+* PointsRedeemed
+* LastUpdated
+
+### Relationships:
+
+* Users to Rides: One-to-Many. A driver (user) can offer multiple rides.
+* Rides to Bookings: One-to-Many. A ride can have multiple passengers (bookings).
+* Users to Bookings: Many-to-Many. Passengers (users) can have multiple bookings, and each booking is linked to one passenger.
+* Bookings to Payments: One-to-One. Each booking has one payment transaction.
+* Users to Vehicles: One-to-Many. A driver can have multiple vehicles registered.
+* Rides to Reviews: One-to-Many. A ride can have multiple reviews from different passengers.
+* Users to LoyaltyPoints: One-to-One. Each user has a loyalty points account where points are accumulated and redeemed.
+
+# Tech Stack:
+### Hardware
+* Development Computers (PC): Universal compatibility and sufficient processing power make PCs ideal for the diverse tasks involved in web and software development.
+* Testing Devices (Various smartphones and tablets): Essential for ensuring the application delivers a consistent and responsive user experience across different devices and operating systems, addressing the wide user base's needs.
+### Software Programs
+* Adobe Creative Suite: Offers a range of professional tools for high-quality design work, essential for creating an attractive and intuitive user interface.
+* * Adobe Photoshop: Industry-standard tool for image editing and optimization, crucial for preparing visuals that are both appealing and performant on web platforms.
+* * Adobe XD: Powerful for wireframing and prototyping, enabling rapid iteration and testing of user interface designs.
+* * Adobe Illustrator: Best for creating scalable vector graphics, ensuring that icons and logos maintain quality across all screen resolutions and sizes.
 
 
