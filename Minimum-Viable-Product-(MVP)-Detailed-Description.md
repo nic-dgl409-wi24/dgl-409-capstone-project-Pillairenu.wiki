@@ -47,6 +47,10 @@ Features that are not essential for the initial version of the product and could
 ![login](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/5edcd36d-79d6-492d-9015-63df2eb32691)
 
 
+![driver-signup](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/8a6f023a-ed69-4975-9536-7fae3a94c784)
+
+
+
 
 
 
