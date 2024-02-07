@@ -40,8 +40,8 @@ Features that could further improve the service and distinguish it from competit
 Features that are not essential for the initial version of the product and could potentially divert focus from the core functionalities:
 * Advanced Analytics for Users: Offering detailed environmental impact savings or ride-sharing behavior analytics. While beneficial for user engagement and promoting sustainable practices, this feature can be developed after establishing the core functionalities.
 # Wireframes
-![RideConnect-Home](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/5276371f-1a20-45b2-b77c-8679dfa8e839)
 
+![RideConnect-Home](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/1747313b-1815-4a33-9493-9555301e68dd)
 
 # Data Model:
 ### Entities and Attributes:
