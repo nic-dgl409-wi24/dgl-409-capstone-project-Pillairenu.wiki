@@ -44,6 +44,10 @@ Features that are not essential for the initial version of the product and could
 ![home](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/4dcd99a9-a604-4594-abc6-98eb23e5a9f0)
 
 
+![login](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/5edcd36d-79d6-492d-9015-63df2eb32691)
+
+
+
 
 
 # Data Model:
