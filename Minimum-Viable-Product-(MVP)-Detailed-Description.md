@@ -41,7 +41,16 @@ Features that are not essential for the initial version of the product and could
 * Advanced Analytics for Users: Offering detailed environmental impact savings or ride-sharing behavior analytics. While beneficial for user engagement and promoting sustainable practices, this feature can be developed after establishing the core functionalities.
 # Wireframes
 
-![home-rideconnect](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/9a19be8a-81c8-4bdc-82c3-3a858b55fcfb)
+![home](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/4dcd99a9-a604-4594-abc6-98eb23e5a9f0)
+![login](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/1d164a2e-84a8-4a04-8a98-3bb527c48e5f)
+![driver-signup](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/e0bb52fa-0003-4eca-b2de-1e3a5234f038)
+![rider-signup](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/2baaf332-8e1b-4061-ba3c-55db2778a372)
+![admin-dashboard-userlist](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/22e26e09-ebde-49ca-aaf6-c0fe0fba3018)
+![admin-dashboard-newsignup](https://github.com/nic-dgl409-wi24/dgl-409-capstone-pro
+![admin-dashboard-dispute](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/936c7503-6241-4468-92fa-e6939e70697b)
+ject-Pillairenu/assets/113142647/7fd9102a-2de0-460c-b1c7-d8fb4446d934)
+![Admin-dashboard](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/74933e49-4962-4b58-a2b9-b6f9c73cd8f1)
+
 
 
 # Data Model:
