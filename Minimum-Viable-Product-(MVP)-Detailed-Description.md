@@ -57,6 +57,22 @@ Features that are not essential for the initial version of the product and could
 
 
 
+![admin-dashboard-userlist](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/ee658223-b901-4b2b-8dc2-a367eedd8815)
+
+
+
+![admin-dashboard-newsignup](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/c7e692d6-8015-427e-bd44-2c8f883d9aa2)
+
+
+
+![admin-dashboard-dispute](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/2432d36b-6820-48cc-886d-227ab15ec1c2)
+
+
+
+![Admin-dashboard](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/cf828847-3c36-4943-b420-ab1f885d0c21)
+
+
+
 
 # Data Model:
 ### Entities and Attributes:
