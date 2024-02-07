@@ -52,6 +52,10 @@ Features that are not essential for the initial version of the product and could
 
 
 
+![rider-signup](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/527b810d-0115-4830-afdf-3ddd2e59154e)
+
+
+
 
 
 # Data Model:
