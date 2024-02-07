@@ -124,9 +124,47 @@ Features that are not essential for the initial version of the product and could
 * Development Computers (PC): Universal compatibility and sufficient processing power make PCs ideal for the diverse tasks involved in web and software development.
 * Testing Devices (Various smartphones and tablets): Essential for ensuring the application delivers a consistent and responsive user experience across different devices and operating systems, addressing the wide user base's needs.
 ### Software Programs
-* Adobe Creative Suite: Offers a range of professional tools for high-quality design work, essential for creating an attractive and intuitive user interface.
-* * Adobe Photoshop: Industry-standard tool for image editing and optimization, crucial for preparing visuals that are both appealing and performant on web platforms.
-* * Adobe XD: Powerful for wireframing and prototyping, enabling rapid iteration and testing of user interface designs.
-* * Adobe Illustrator: Best for creating scalable vector graphics, ensuring that icons and logos maintain quality across all screen resolutions and sizes.
+
+* Adobe Photoshop: Industry-standard tool for image editing and optimization, crucial for preparing visuals that are both appealing and performant on web platforms.
+* Adobe XD: Powerful for wireframing and prototyping, enabling rapid iteration and testing of user interface designs.
+* Adobe Illustrator: Best for creating scalable vector graphics, ensuring that icons and logos maintain quality across all screen resolutions and sizes.
+* Visual Studio Code: A versatile code editor with extensive support for web technologies, debugging, and version control, enhancing developer productivity.
+* XAMPP/MAMP: Simplifies the development environment setup by bundling PHP, MySQL, and Apache, allowing for easy local testing and development.
+* PHPMyAdmin: Provides a user-friendly web interface for managing MySQL databases, facilitating data administration without deep command-line knowledge.
+
+### SaaS (Software as a Service)
+* GitHub: Essential for version control and collaboration, enabling teams to manage code changes, review contributions, and track issues efficiently.
+* Trello: Offers a flexible, visual way to manage project tasks and milestones, fostering agile development practices.
+* Toggl: Useful for time tracking and project management, helping teams to monitor development efforts and maintain project timelines.
+### Cloud Services
+* AWS: Provides a scalable, reliable infrastructure for hosting web applications, databases, and handling potential integrations with continuous integration and deployment pipelines. Its global presence ensures high availability and performance.
+### Technologies
+* HTML/CSS/JavaScript: The foundational technologies for building web applications, ensuring structure, style, and functionality.
+* Sass/SCSS: Enhances CSS with variables, nested rules, and mixins, making styling more maintainable and modular.
+* Bootstrap: Offers a framework for developing responsive and mobile-first web pages quickly, thanks to its pre-designed UI components.
+* PHP: A widely used server-side language, ideal for dynamic content and database interactions, offering a rich ecosystem and comprehensive documentation.
+* MySQL: A reliable and scalable relational database management system, perfect for handling the data storage needs of a platform like RideConnect
+
+
+# MVP Timeline
+## February (Weeks 1-4): MVP Plan for RideConnect
+### Week 1: MVP Planning and Design Completion and Backend Setup 
+* Detailing MVP functionalities and tech stack.
+* Beginning moodboard creation and wireframe design.
+* Finalizing mockups and UI designs.
+* Setting up the PHP environment and MySQL database.
+### Week 2-3: MVP Frontend and Backend Development
+* Backend development, database setup.
+* Frontend development with HTML, CSS, JavaScript, and Bootstrap.
+* Initial feature implementation.
+* Developing user registration and authentication systems.
+### Week 4 (Feb 22-28): MVP Functional Development
+* Developing the dashboard for admin, user and vehicle management.
+* Implementing ride posting and searching functionalities.
+* Feature completion, MVP testing and refinements.
+* Final adjustments, deployment preparation.
+* MVP launch.
+
+
 
 
