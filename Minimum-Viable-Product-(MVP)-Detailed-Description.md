@@ -164,6 +164,13 @@ Features that are not essential for the initial version of the product and could
 * Feature completion, MVP testing and refinements.
 * Final adjustments, deployment preparation.
 * MVP launch.
+# Challenges and Risks
+### Development Delays
+* Challenge: Potential delays in development timelines due to unforeseen technical issues or resource constraints.
+* Mitigation: Adopt agile development methodologies to allow for flexibility. Maintain a prioritized backlog to focus on delivering key functionalities first. Ensure transparent communication with stakeholders regarding progress and challenges.
+### Dependency on Third-Party Services
+* Challenge: Reliance on external services for maps, payment processing, or SMS notifications, which could lead to integration issues or service disruptions.
+* Mitigation: Choose reputable service providers with reliable uptime records. Implement fallback mechanisms and monitor service health actively.
 
 
 
