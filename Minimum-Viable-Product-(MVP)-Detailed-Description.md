@@ -81,6 +81,12 @@ Features that are not essential for the initial version of the product and could
 
 
 
+![search a ride](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/5aaa69f4-74c2-4354-8600-da13dd0120b7)
+
+
+![Driver-dashboard – 1](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/4cc811b4-5f0c-45dd-89ce-2e418e080554)
+
+
 # Data Model:
 
 ### Entities and Attributes:
