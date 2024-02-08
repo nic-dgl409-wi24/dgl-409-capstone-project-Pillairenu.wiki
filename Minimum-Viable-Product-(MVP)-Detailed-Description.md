@@ -82,6 +82,7 @@ Features that are not essential for the initial version of the product and could
 
 ![Admin-dashboard](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/cf828847-3c36-4943-b420-ab1f885d0c21)
 
+![Find a-ride](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/bd93423e-bea6-4bb1-8587-234d69778742)
 
 
 # Data Model:
