@@ -71,11 +71,32 @@ Establish a fleet of shuttle buses to operate on the most affected routes by the
 * Fleet Management Software: Utilize GPS tracking and route optimization software to manage the shuttle fleet efficiently.
 * Mobile App & Website: Develop a simple app and website for real-time tracking of shuttles and schedule information, using technologies like React for the frontend and Node.js for the backend.
 * Payment System: Integrate a digital payment system using Stripe or PayPal for online ticket purchases.
+
 **Strengths:**
 
 * Provides a direct response to the lack of public transit.
 * Scheduled routes and times can be optimized based on demand.
+
 **Weaknesses:**
 
 * High initial investment for shuttle purchase and maintenance.
 * Limited scalability and flexibility in routes and scheduling.
+
+### Subscription-Based E-Bike and Scooter Share
+ Introduce an electric bike and scooter sharing service with stations located throughout the affected areas, offering an eco-friendly and flexible transportation option.
+
+**Technology Stack:**
+
+* Mobile App: Developed using Flutter for cross-platform compatibility, allowing users to locate, unlock, and pay for e-bikes/scooters.
+* IoT Technology: Utilize IoT devices for locking mechanisms and tracking the location of the bikes/scooters.
+* Payment Integration: Implement a subscription-based model with options for pay-per-ride, using Stripe for payment processing.
+
+ **Strengths:**
+
+* Offers an environmentally sustainable option.
+* Provides flexibility for short-distance travel without the need for scheduling.
+
+**Weaknesses:**
+
+* Requires significant infrastructure setup for charging stations and maintenance.
+* Weather and topography might limit usability in certain areas.
