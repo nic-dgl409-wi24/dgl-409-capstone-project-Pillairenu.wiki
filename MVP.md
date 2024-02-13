@@ -55,3 +55,18 @@ Lyft operates as a commercial ride-hailing service, connecting passengers with d
 * Carpooling Focus: Poparide's model encourages sharing existing journeys, aligning with sustainable travel practices by reducing the number of vehicles on the road for similar routes.
 * Cost Efficiency: Passengers contribute towards the driver's travel costs, making it a more economical option compared to commercial ride-hailing services. The platform's pricing is transparent, typically based on a per-kilometer contribution.
 * Regional Focus: Poparide's services are primarily available in specific regions or corridors, which might not cover all potential travel routes desired by users. This limited geographic coverage can be a significant constraint for users looking for rides outside of the platform's operational areas.
+
+## Alternative solutions to the problem
+
+1. Public Transit Expansion
+* Approach: Invest in expanding and enhancing the public transit system to cover more areas with increased frequency and reliability.
+* Tech Stack: Integration of smart technology for real-time tracking of buses and route optimization using AI algorithms.
+* Pros: Provides a systematic, wide-reaching solution catering to a broad user base; environmentally sustainable compared to individual car use.
+* Cons: High initial investment and long implementation timeline; subject to funding and political will; does not address immediate needs during transit strikes.
+2. Subscription-Based Local Shuttle Services
+Implement a network of smaller, subscription-based shuttle services that operate on fixed routes with predetermined schedules, tailored to the most frequented corridors and peak times.
+* Tech Stack: Utilize cloud-based scheduling and routing software, mobile application development for user access and payment (using React Native for cross-platform compatibility), and GPS tracking for real-time shuttle location updates.
+
+* Pros: Offers a predictable and reliable service for regular commutes; can be quickly scaled up or down based on demand; creates local employment opportunities.
+
+* Cons: Limited flexibility for users outside of the main routes or schedules; requires significant coordination and capital for shuttle acquisition and operation.
