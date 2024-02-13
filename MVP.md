@@ -58,12 +58,12 @@ Lyft operates as a commercial ride-hailing service, connecting passengers with d
 
 ## Alternative solutions to the problem
 
-1. Public Transit Expansion
+### Public Transit Expansion
 * Approach: Invest in expanding and enhancing the public transit system to cover more areas with increased frequency and reliability.
 * Tech Stack: Integration of smart technology for real-time tracking of buses and route optimization using AI algorithms.
 * Pros: Provides a systematic, wide-reaching solution catering to a broad user base; environmentally sustainable compared to individual car use.
 * Cons: High initial investment and long implementation timeline; subject to funding and political will; does not address immediate needs during transit strikes.
-2. Subscription-Based Local Shuttle Services
+### Subscription-Based Local Shuttle Services
 Implement a network of smaller, subscription-based shuttle services that operate on fixed routes with predetermined schedules, tailored to the most frequented corridors and peak times.
 * Tech Stack: Utilize cloud-based scheduling and routing software, mobile application development for user access and payment (using React Native for cross-platform compatibility), and GPS tracking for real-time shuttle location updates.
 
