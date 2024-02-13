@@ -42,7 +42,7 @@ In the competitive landscape of ride-sharing services, Poparide and Lyft each pr
 ### [Lyft](https://www.lyft.com/)
 Lyft operates as a commercial ride-hailing service, connecting passengers with drivers who use their personal vehicles to provide transportation on-demand. Lyft is known for its wide availability in urban areas, offering various service levels from standard rides to luxury experiences. The platform caters to short to medium intra-city trips, providing an alternative to traditional taxi services with the convenience of app-based booking and payment.
 
-****Key Characteristics:
+**Key Characteristics:**
 
 * Commercial Model: Unlike carpooling services, Lyft operates on a commercial basis where drivers earn income for the rides provided. This model includes a pricing structure that covers driver compensation, with Lyft taking a percentage of the fare.
 * On-Demand Service: Lyft's primary advantage is its on-demand availability, allowing users to book rides instantly through the app, making it highly convenient for urban commuters and travelers.
