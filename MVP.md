@@ -18,3 +18,16 @@ RideConnect revolutionizes local transportation by focusing on intra-city connec
 * **Offering Tailored User-Centric Features with Robust Security:** RideConnect stands out by providing a safe, reliable, and convenient transportation experience with features specifically designed for intra-city travel needs. Coupled with robust security measures, it ensures that users have a positive and secure experience, setting a new standard for local transportation solutions.
 
 By focusing on intra-city travel, RideConnect not only addresses the immediate transportation needs of the Comox Valley, Courtenay, and Campbell River regions but also contributes to the broader goals of environmental sustainability, community connectivity, and the creation of a more inclusive and accessible local transportation infrastructure.
+## USER PERSONA
+
+
+
+![Jordan Johnson](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/4d77c89c-d74e-45af-8f35-7856beb3d843)
+
+
+
+![Alex Morgan](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/a830a977-7346-49a1-8acf-b1e038e4c6ff)
+
+
+
+![Zara Maheen](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/0df6e97f-0196-4fb3-ae12-a1b00d1d3e78)
