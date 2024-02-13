@@ -59,14 +59,23 @@ Lyft operates as a commercial ride-hailing service, connecting passengers with d
 ## Alternative solutions to the problem
 
 ### Public Transit Expansion
-* Approach: Invest in expanding and enhancing the public transit system to cover more areas with increased frequency and reliability.
+ Invest in expanding and enhancing the public transit system to cover more areas with increased frequency and reliability.
 * Tech Stack: Integration of smart technology for real-time tracking of buses and route optimization using AI algorithms.
 * Pros: Provides a systematic, wide-reaching solution catering to a broad user base; environmentally sustainable compared to individual car use.
 * Cons: High initial investment and long implementation timeline; subject to funding and political will; does not address immediate needs during transit strikes.
-### Subscription-Based Local Shuttle Services
-Implement a network of smaller, subscription-based shuttle services that operate on fixed routes with predetermined schedules, tailored to the most frequented corridors and peak times.
-* Tech Stack: Utilize cloud-based scheduling and routing software, mobile application development for user access and payment (using React Native for cross-platform compatibility), and GPS tracking for real-time shuttle location updates.
+### Dedicated Shuttle Service
+Establish a fleet of shuttle buses to operate on the most affected routes by the transit strike, providing scheduled services during peak hours.
 
-* Pros: Offers a predictable and reliable service for regular commutes; can be quickly scaled up or down based on demand; creates local employment opportunities.
+**Technology Stack:**
 
-* Cons: Limited flexibility for users outside of the main routes or schedules; requires significant coordination and capital for shuttle acquisition and operation.
+* Fleet Management Software: Utilize GPS tracking and route optimization software to manage the shuttle fleet efficiently.
+* Mobile App & Website: Develop a simple app and website for real-time tracking of shuttles and schedule information, using technologies like React for the frontend and Node.js for the backend.
+* Payment System: Integrate a digital payment system using Stripe or PayPal for online ticket purchases.
+**Strengths:**
+
+* Provides a direct response to the lack of public transit.
+* Scheduled routes and times can be optimized based on demand.
+**Weaknesses:**
+
+* High initial investment for shuttle purchase and maintenance.
+* Limited scalability and flexibility in routes and scheduling.
