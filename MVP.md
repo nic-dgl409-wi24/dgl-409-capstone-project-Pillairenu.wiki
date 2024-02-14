@@ -111,10 +111,10 @@ Establish a fleet of shuttle buses to operate on the most affected routes by the
 ## Proposed Solution
 RideConnect introduces a novel peer-to-peer ride-sharing platform tailored specifically for the Comox Valley, Courtenay, and Campbell River regions. It is designed to enhance local transportation by facilitating ride-sharing among community members for non-commercial purposes. This platform differentiates itself through several key features:
 
-* Peer-to-Peer Ride Sharing: RideConnect enables individuals already planning a trip to share their extra seats with others, fostering a community-based approach to travel.
-* Community Integration and Social Travel: The app promotes social connections by allowing users to select ride companions based on shared interests, enhancing the sense of community.
-* Flexible and Informal Arrangements: It offers a platform for users to arrange rides with flexibility in timing, locations, and pricing, making it distinct from more formalized ride-sharing services.
-* Unique Payment Methods: RideConnect introduces alternative 'payments', such as fare splitting or loyalty rewards, creating a community-focused economic ecosystem.
-* Community Event Carpooling: This feature encourages community engagement by facilitating ridesharing to local events.
-* Environmental Focus: By prioritizing carpooling, RideConnect aims to reduce traffic congestion and carbon emissions, underlining its commitment to environmental sustainability.
-* Safety and Trust: The platform implements safety features tailored to a community-based approach, including user verification and ratings, to ensure a trustworthy environment.
+* **Peer-to-Peer Ride Sharing**: RideConnect enables individuals already planning a trip to share their extra seats with others, fostering a community-based approach to travel.
+* **Community Integration and Social Travel**: The app promotes social connections by allowing users to select ride companions based on shared interests, enhancing the sense of community.
+* **Flexible and Informal Arrangements**: It offers a platform for users to arrange rides with flexibility in timing, locations, and pricing, making it distinct from more formalized ride-sharing services.
+* **Unique Payment Methods**: RideConnect introduces alternative 'payments', such as fare splitting or loyalty rewards, creating a community-focused economic ecosystem.
+* **Community Event Carpooling**: This feature encourages community engagement by facilitating ridesharing to local events.
+* **Environmental Focus**: By prioritizing carpooling, RideConnect aims to reduce traffic congestion and carbon emissions, underlining its commitment to environmental sustainability.
+* **Safety and Trust**: The platform implements safety features tailored to a community-based approach, including user verification and ratings, to ensure a trustworthy environment.
