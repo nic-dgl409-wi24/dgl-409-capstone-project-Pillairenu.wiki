@@ -19,7 +19,7 @@ RideConnect introduces a groundbreaking solution to the transportation challenge
 
 By directly addressing the unique transportation needs of the Comox Valley, Courtenay, and Campbell River regions, RideConnect goes beyond merely providing a service. It envisions a transformed local transportation landscape that is more inclusive, sustainable, and community-oriented. RideConnect's innovative platform not only meets the immediate travel needs of its users but also contributes to a broader vision of a connected, environmentally conscious, and thriving community.
 
-
+## USER PERSONA
 
 ![Jordan Johnson](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/4d77c89c-d74e-45af-8f35-7856beb3d843)
 
