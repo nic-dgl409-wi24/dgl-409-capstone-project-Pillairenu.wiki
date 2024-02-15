@@ -258,3 +258,4 @@ Looking forward, I aim to become a proficient full-stack developer, leading proj
 
 ## Mockups
 https://xd.adobe.com/view/f11b13d1-ac00-4126-8183-6c10cd4655ec-a448/?fullscreen
+https://xd.adobe.com/view/f11b13d1-ac00-4126-8183-6c10cd4655ec-a448/?fullscreen
