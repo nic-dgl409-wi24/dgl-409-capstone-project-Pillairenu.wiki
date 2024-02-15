@@ -148,14 +148,14 @@ Possible regulatory challenges specific to peer-to-peer ride-sharing.
 RideConnect's community-driven model is superior to the alternatives of AI-powered public transit adjustments, dedicated shuttle services, and subscription-based e-bike and scooter shares primarily because it directly addresses the core needs of the community for connectivity, affordability, and sustainability. Unlike the high costs and implementation barriers associated with expanding public transit or establishing a dedicated shuttle service, RideConnect leverages existing resources (personal vehicles) and desires (to connect and share) within the community, making it more scalable and adaptable. Furthermore, its focus on reducing carbon emissions through shared rides aligns closely with growing environmental concerns, offering a more impactful solution than the limited scope of e-bike and scooter sharing schemes, especially in areas affected by weather and topographical challenges.
 
 In conclusion, RideConnect stands out by offering a holistic solution that not only meets the immediate transportation needs but also builds towards a more connected, sustainable, and resilient community. Its innovative use of technology, combined with a clear understanding of local needs, positions RideConnect as a leading model for future transportation solutions.
-## Tech Stack
+### Tech Stack
 
-### Hardware
+** Hardware**
 
 * Development Computers (PC): Universal compatibility and sufficient processing power make PCs ideal for the diverse tasks involved in web and software development.
 * Testing Devices (Various smartphones and tablets): Essential for ensuring the application delivers a consistent and responsive user experience across different devices and operating systems, addressing the wide user base's needs.
 
-### Software Programs
+**Software Programs**
 
 * Adobe Photoshop: Industry-standard tool for image editing and optimization, crucial for preparing visuals that are both appealing and performant on web platforms.
 * Adobe XD: Powerful for wireframing and prototyping, enabling rapid iteration and testing of user interface designs.
@@ -164,17 +164,17 @@ In conclusion, RideConnect stands out by offering a holistic solution that not o
 * XAMPP/MAMP: Simplifies the development environment setup by bundling PHP, MySQL, and Apache, allowing for easy local testing and development.
 * PHPMyAdmin: Provides a user-friendly web interface for managing MySQL databases, facilitating data administration without deep command-line knowledge.
 
-### SaaS (Software as a Service)
+**SaaS (Software as a Service)**
 
 * GitHub: Essential for version control and collaboration, enabling teams to manage code changes, review contributions, and track issues efficiently.
 * Trello: Offers a flexible, visual way to manage project tasks and milestones, fostering agile development practices.
 * Toggl: Useful for time tracking and project management, helping teams to monitor development efforts and maintain project timelines.
 
-### Cloud Services
+**Cloud Services**
 
 * AWS: Provides a scalable, reliable infrastructure for hosting web applications, databases, and handling potential integrations with continuous integration and deployment pipelines. Its global presence ensures high availability and performance.
 
-### Technologies
+**Technologies**
 
 * HTML/CSS/JavaScript: The foundational technologies for building web applications, ensuring structure, style, and functionality.
 * Sass/SCSS: Enhances CSS with variables, nested rules, and mixins, making styling more maintainable and modular.
