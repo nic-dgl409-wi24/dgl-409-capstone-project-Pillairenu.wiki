@@ -251,5 +251,7 @@ Looking forward, I aim to become a proficient full-stack developer, leading proj
 ![Artboard – 3](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/f1f4d76b-1b5e-4561-939a-c297a406850d)
 
 
+![Artboard – 4](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/c87496d5-9ace-4c5a-93c6-39719ac75b76)
 
-![Artboard – 4](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/52c18e72-bd98-4513-9aa3-b674e4e792dd)
+
+![Artboard – 5](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/bdbd6f39-d314-459e-a396-23335662259d)
