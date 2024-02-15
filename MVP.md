@@ -20,7 +20,8 @@ RideConnect introduces a groundbreaking solution to the transportation challenge
 * **Offering Tailored User-Centric Features with Robust Security:** RideConnect stands out by providing a safe, reliable, and convenient transportation experience with features specifically designed for intra-city and inter-city travel needs. Coupled with robust security measures, it ensures that users have a positive and secure experience, setting a new standard for local transportation solutions.
 
 By directly addressing the unique transportation needs of the Comox Valley, Courtenay, and Campbell River regions, RideConnect goes beyond merely providing a service. It envisions a transformed local transportation landscape that is more inclusive, sustainable, and community-oriented. RideConnect's innovative platform not only meets the immediate travel needs of its users but also contributes to a broader vision of a connected, environmentally conscious, and thriving community.
-
+<!-- This content will not appear in the rendered Markdown -->
+<!-- This content will not appear in the rendered Markdown -->
 ## USER PERSONA
 
 ![Jordan Johnson](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/4d77c89c-d74e-45af-8f35-7856beb3d843)
@@ -33,7 +34,9 @@ By directly addressing the unique transportation needs of the Comox Valley, Cour
 
 ![Zara Maheen](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/0df6e97f-0196-4fb3-ae12-a1b00d1d3e78)
 
+<!-- This content will not appear in the rendered Markdown -->
 ## USER STORIES
+<!-- This content will not appear in the rendered Markdown -->
 
 ![Screenshot 2024-02-13 103215](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/635e916a-0d4e-4c8b-8dd2-352b3622aec4)
 
@@ -170,9 +173,10 @@ Possible regulatory challenges specific to peer-to-peer ride-sharing.
 RideConnect's community-driven model is superior to the alternatives of AI-powered public transit adjustments, dedicated shuttle services, and subscription-based e-bike and scooter shares primarily because it directly addresses the core needs of the community for connectivity, affordability, and sustainability. Unlike the high costs and implementation barriers associated with expanding public transit or establishing a dedicated shuttle service, RideConnect leverages existing resources (personal vehicles) and desires (to connect and share) within the community, making it more scalable and adaptable. Furthermore, its focus on reducing carbon emissions through shared rides aligns closely with growing environmental concerns, offering a more impactful solution than the limited scope of e-bike and scooter sharing schemes, especially in areas affected by weather and topographical challenges.
 
 In conclusion, RideConnect stands out by offering a holistic solution that not only meets the immediate transportation needs but also builds towards a more connected, sustainable, and resilient community. Its innovative use of technology, combined with a clear understanding of local needs, positions RideConnect as a leading model for future transportation solutions.
+
 ### Tech Stack
 
-** Hardware**
+**Hardware**
 
 * Development Computers (PC): Universal compatibility and sufficient processing power make PCs ideal for the diverse tasks involved in web and software development.
 * Testing Devices (Various smartphones and tablets): Essential for ensuring the application delivers a consistent and responsive user experience across different devices and operating systems, addressing the wide user base's needs.
@@ -260,7 +264,8 @@ Looking forward, I aim to become a proficient full-stack developer, leading proj
 
 ## Mockups
 
-* https://xd.adobe.com/view/d9bded12-9562-4da4-bcf0-fc8a2e9630c8-8cee/?fullscreen
+* [ADMIN FUNCTIONALITY](https://xd.adobe.com/view/d9bded12-9562-4da4-bcf0-fc8a2e9630c8-8cee/?fullscreen)
 
-* https://xd.adobe.com/view/14affce4-0a70-46f3-8474-00b695a73e7a-41fc/?fullscreen
-* https://xd.adobe.com/view/206e4ca5-858b-4785-ab78-c198a85ff4d2-753d/?fullscreen
+
+* [DRIVER FUNCTIONALITY](https://xd.adobe.com/view/14affce4-0a70-46f3-8474-00b695a73e7a-41fc/?fullscreen)
+* [PASSENGER FUNCTIONALITY](https://xd.adobe.com/view/206e4ca5-858b-4785-ab78-c198a85ff4d2-753d/?fullscreen)
