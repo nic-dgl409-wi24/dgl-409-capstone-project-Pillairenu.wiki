@@ -242,16 +242,16 @@ Looking forward, I aim to become a proficient full-stack developer, leading proj
 ## Wireframes
 
 
-![Artboard – 1](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/20ab7dbc-ca9e-4d1b-863f-75d1c322593a)
+<kbd>![Artboard – 1](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/20ab7dbc-ca9e-4d1b-863f-75d1c322593a)</kbd>
 
 
-![Artboard – 2](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/f53e5b5d-25f8-49de-b2c0-bc36ad6d6641)
+<kbd>![Artboard – 2](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/f53e5b5d-25f8-49de-b2c0-bc36ad6d6641)</kbd>
 
 
-![Artboard – 3](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/f1f4d76b-1b5e-4561-939a-c297a406850d)
+<kbd>![Artboard – 3](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/f1f4d76b-1b5e-4561-939a-c297a406850d)</kbd>
 
 
-![Artboard – 4](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/c87496d5-9ace-4c5a-93c6-39719ac75b76)
+<kbd>![Artboard – 4](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/c87496d5-9ace-4c5a-93c6-39719ac75b76)</kbd>
 
 
-![Artboard – 5](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/bdbd6f39-d314-459e-a396-23335662259d)
+<kbd>![Artboard – 5](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/bdbd6f39-d314-459e-a396-23335662259d)</kbd>
