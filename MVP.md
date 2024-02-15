@@ -255,3 +255,5 @@ Looking forward, I aim to become a proficient full-stack developer, leading proj
 
 
 <kbd>![Artboard – 5](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/bdbd6f39-d314-459e-a396-23335662259d)</kbd>
+
+## Mockups
