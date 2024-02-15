@@ -33,6 +33,26 @@ By directly addressing the unique transportation needs of the Comox Valley, Cour
 
 ## USER STORIES
 
+![Screenshot 2024-02-13 103215](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/635e916a-0d4e-4c8b-8dd2-352b3622aec4)
+
+![Screenshot 2024-02-13 103247](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/7d3ac831-24da-477b-bad5-a30c1d0d7258)
+
+![Screenshot 2024-02-13 103314](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/ca4f0b4e-12cb-4588-9646-4d366a4437b4)
+
+![Screenshot 2024-02-13 103343](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/d2e7705b-28fa-49a0-a9fb-7cdbeb43c9a1)
+
+![Screenshot 2024-02-13 103414](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/20787ff8-de45-4a50-9244-d97d6bf50ef1)
+
+## Customer Journey Map
+
+![Customer journey map-Jordan](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/ef9b8d3c-e4e2-46d8-9306-57ae500658de)
+
+
+![Customer journey map- Zara](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/a736c433-9019-4a3f-8b4d-f1410179fff0)
+
+
+![Customer journey map- Alex - Page 1](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/e9a2af02-4dc5-4a94-b3f3-a1c1fe03583c)
+
 
 ## Competitive Landscape: Lyft and Poparide
 
