@@ -240,4 +240,6 @@ Looking forward, I aim to become a proficient full-stack developer, leading proj
 * MVP launch.
 
 ## Wireframes
-<kbd>![RideConnect-Home](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/64e8c804-d659-468a-ba80-0d8a49dee254)</kbd>
+
+
+![Artboard – 1](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/20ab7dbc-ca9e-4d1b-863f-75d1c322593a)
