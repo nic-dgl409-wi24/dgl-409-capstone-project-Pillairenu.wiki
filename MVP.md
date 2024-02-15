@@ -180,4 +180,41 @@ In conclusion, RideConnect stands out by offering a holistic solution that not o
 * Sass/SCSS: Enhances CSS with variables, nested rules, and mixins, making styling more maintainable and modular.
 * Bootstrap: Offers a framework for developing responsive and mobile-first web pages quickly, thanks to its pre-designed UI components.
 * PHP: A widely used server-side language, ideal for dynamic content and database interactions, offering a rich ecosystem and comprehensive documentation.
-* MySQL: A reliable and scalable relational database management system, perfect for handling the data storage needs of a platform like RideConnect
+* MySQL: A reliable and scalable relational database management system, perfect for handling the data storage needs of a platform like RideConnect.
+
+## My Qualifications
+
+I'm Renu Gopinatha Pillai, a determined and detail-oriented postgraduate student at North Island College, specializing in Digital Design and Development. My journey is fueled by a passion for creating innovative digital solutions, backed by a strong foundation in Computer Science with an M.Tech and B.Tech. My education has evolved from theoretical studies to practical, hands-on experiences in web development, design, and project management.
+
+My technical expertise spans HTML, CSS, JavaScript, PHP, with hands-on experience in frameworks like Bootstrap and Feathers JS, and proficiency in database management with MySQL. I've enhanced web projects with WordPress, explored MVC in PHP, and delved into UI/UX design using Adobe XD, Illustrator, and Figma. My skills also extend to deploying projects on cPanel and developing applications in Node.js, underpinned by effective use of GitHub for version control.
+
+Throughout my academic and professional journey, I've developed and contributed to web projects that range from creating dynamic user interfaces, managing databases, to implementing full-scale web applications. Notable projects include a real estate platform, a weather tracking app, and a movie review application, showcasing my ability to navigate complex challenges and deliver impactful digital solutions.
+
+With over 1.5 years of experience in startups, I've gained practical insights into web development, working on diverse projects from educational systems to learning management systems. I actively engage with the developer community, sharing knowledge and seeking continuous learning opportunities.
+
+Looking forward, I aim to become a proficient full-stack developer, leading projects that leverage emerging technologies for innovative solutions. My Capstone project, a comprehensive Ride-Sharing Application, epitomizes my commitment to addressing community transportation challenges through technology, focusing on sustainability, efficiency, and user-centric design. This project not only highlights my technical skills but also my dedication to enhancing community connectivity and promoting eco-friendly practices in transportation.
+## MVP Timeline
+
+### February (Weeks 1-4): MVP Plan for RideConnect
+
+### Week 1: MVP Planning and Design Completion and Backend Setup 
+
+* Detailing MVP functionalities and tech stack.
+* Beginning moodboard creation and wireframe design.
+* Finalizing mockups and UI designs.
+* Setting up the PHP environment and MySQL database.
+
+### Week 2-3: MVP Frontend and Backend Development
+
+* Backend development, database setup.
+* Frontend development with HTML, CSS, JavaScript, and Bootstrap.
+* Initial feature implementation.
+* Developing user registration and authentication systems.
+
+### Week 4 (Feb 22-28): MVP Functional Development
+
+* Developing the dashboard for admin, user and vehicle management.
+* Implementing ride posting and searching functionalities.
+* Feature completion, MVP testing and refinements.
+* Final adjustments, deployment preparation.
+* MVP launch.
