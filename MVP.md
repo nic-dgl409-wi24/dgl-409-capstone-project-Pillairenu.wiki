@@ -1,4 +1,6 @@
+
 # RideConnect MVP-Milestone 2
+
 ## Problem definition
 
 In the Comox Valley, Courtenay, and Campbell River regions, residents and commuters face significant transportation challenges that impact their daily lives and the environment. These challenges include limited coverage and reliability of public transportation, unreliable services outside standard hours, and the environmental and financial burdens imposed by traditional car rentals and taxis. These challenges lead to limited mobility for residents, preventing access to essential services, opportunities for employment, and social engagement, especially during off-peak hours and in less accessible areas. Additionally, the lack of sustainable, community-focused transportation solutions fails to address the growing environmental concerns and the desire for stronger community bonds among residents. RideConnect aims to bridge this gap by providing an innovative, peer-to-peer ride-sharing platform tailored to the unique needs of these communities, promoting environmental sustainability, enhancing local transportation reliability and coverage, and fostering a sense of belonging and mutual support among residents.
