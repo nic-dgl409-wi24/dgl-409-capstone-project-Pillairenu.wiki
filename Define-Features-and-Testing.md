@@ -80,5 +80,6 @@ The Minimum Viable Product (MVP) has laid a strong foundation for our ride-shari
 
 ## Mood board
 
-
+<kbd>
 ![Moodboard](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/61a04f7c-2b7b-47d2-bea4-613953ed1e0a)
+</kbd>
