@@ -30,9 +30,7 @@ The Minimum Viable Product (MVP) has laid a strong foundation for our ride-shari
 ### Won't Have This Time
 * Real-Time Ride Sharing: Due to complexity and current priorities, this feature will be postponed.
 ## UX and QA Testing Plans
-### UX Testing Plan
-* User Testing: Conduct task-based usability tests with participants from our target audience to assess the new features' usability and gather feedback.
-* Observational Testing: Post-use interviews will be conducted to collect qualitative insights into user experiences and identify any areas of confusion or improvement.
+
 ### Quality Assurance (QA) Testing
 
 **Navigation:**
@@ -61,21 +59,22 @@ The Minimum Viable Product (MVP) has laid a strong foundation for our ride-shari
 
 * Recruit participants from your target audience and conduct task-based usability tests.
 * Observe and note any difficulties or confusions users experience while navigating your app.
+
 **Observational Testing (Interviews):**
 * Conduct interviews with users after they have used your app to gather qualitative feedback.
 
 **Performance and Speed Testing**
-1. **Page Load Speed:**Utilize Google's PageSpeed Insights to analyze the loading times of your web pages and receive recommendations for improvements.
+* Page Load Speed:Utilize Google's PageSpeed Insights to analyze the loading times of your web pages and receive recommendations for improvements.
 
-2. **Mobile Responsiveness and Browser Compatibility:**Test on multiple devices manually or use a service like BrowserStack to automate cross-browser testing.
+* Mobile Responsiveness and Browser Compatibility:Test on multiple devices manually or use a service like BrowserStack to automate cross-browser testing.
 
 **Accessibility Testing**
 
 1. Screen Reader Compatibility and Keyboard Navigation:
 
-* Manually test with screen readers like NVDA or VoiceOver.
-* Ensure all interactive elements are keyboard accessible.
+* * Manually test with screen readers like NVDA or VoiceOver.
+* * Ensure all interactive elements are keyboard accessible.
 2. Color Contrast:
 
-* Use tools like the WebAIM Color Contrast Checker to ensure text is readable against background colors.
+* * Use tools like the WebAIM Color Contrast Checker to ensure text is readable against background colors.
 
