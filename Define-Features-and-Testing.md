@@ -72,9 +72,9 @@ The Minimum Viable Product (MVP) has laid a strong foundation for our ride-shari
 
 1. Screen Reader Compatibility and Keyboard Navigation:
 
-* * Manually test with screen readers like NVDA or VoiceOver.
-* * Ensure all interactive elements are keyboard accessible.
+   * Manually test with screen readers like NVDA or VoiceOver.
+   * Ensure all interactive elements are keyboard accessible.
 2. Color Contrast:
 
-* * Use tools like the WebAIM Color Contrast Checker to ensure text is readable against background colors.
+   * Use tools like the WebAIM Color Contrast Checker to ensure text is readable against background colors.
 
