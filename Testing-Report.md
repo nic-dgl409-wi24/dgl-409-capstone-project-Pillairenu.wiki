@@ -42,7 +42,7 @@ Recommendations for optimizing web pages were provided to improve loading speed 
 ## Accessibility Testing
 ### Test Plans:
 Color and Appearance
-R### esults:
+Results:
 Accessibility testing focused on ensuring text readability against background colors.
 Tools like the WebAIM Color Contrast Checker were used to verify compliance with accessibility standards.
 ## Conclusion
