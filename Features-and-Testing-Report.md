@@ -8,7 +8,7 @@ RideConnect aims to revolutionize local travel in the Comox Valley, Courtenay, a
 
 * **Ride Posting by Drivers:** Drivers can post rides, including comprehensive details like departure, arrival, timings, and available seats, integrated with HERE Map API for route visualization.
 
-* **User Dashboards: **Specialized dashboards for drivers and passengers to manage rides, bookings, and personal account details.
+* **User Dashboards:** Specialized dashboards for drivers and passengers to manage rides, bookings, and personal account details.
 
 * **Logout Functionality:** Ensures users can securely log out, maintaining the platform's security.
 
