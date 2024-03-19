@@ -12,4 +12,4 @@ RideConnect aims to revolutionize local travel in the Comox Valley, Courtenay, a
 * **HERE Map API Integration:** Augments ride postings with clear, visual route information, leveraging HERE Map API.
 * **JavaScript Form Validation and Success Messages:** Improves user input experience with real-time form validation and feedback.
 * **Search Functionality:** Streamlines ride selection by allowing users to search and filter rides based on specific locations.
-***Payment Method:** Introduces a points-based payment system to foster user engagement and app usage, rewarding users with points for ride bookings.
+* **Payment Method:** Introduces a points-based payment system to foster user engagement and app usage, rewarding users with points for ride bookings.
