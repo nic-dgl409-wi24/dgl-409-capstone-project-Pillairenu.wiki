@@ -29,7 +29,7 @@ The initial plan to implement a kilometer-based point system faced challenges du
 # Summary of Test Plan
 ## QA Testing
 
-**W3C HTML and CSS Validation: **
+**W3C HTML and CSS Validation:**
 
 Ensured that the website's HTML and CSS code passed W3C standards for compliance and accessibility, improving cross-browser compatibility and website performance.
 ## UX Testing
