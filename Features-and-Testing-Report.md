@@ -2,7 +2,7 @@
 ## Intended Goal:
 RideConnect aims to revolutionize local travel in the Comox Valley, Courtenay, and Campbell River regions through a community-driven, peer-to-peer ride-sharing platform. This innovative approach facilitates members of the community in sharing extra seats in their vehicles with others traveling in the same direction, setting it apart from traditional ride-sharing services.
 ## Features Implemented:
-* ### User and Driver Registration:Facilitates both drivers and passengers to sign up by providing essential details, enhancing the platform's security and reliability.
+* **User and Driver Registration:** Facilitates both drivers and passengers to sign up by providing essential details, enhancing the platform's security and reliability.
 
 * **User Sign-up and Authentication:** Streamlines the sign-up process with email verification and implements a secure login mechanism with password encryption.
 * **Ride Posting by Drivers:** Drivers can post rides, including comprehensive details like departure, arrival, timings, and available seats, integrated with HERE Map API for route visualization.
