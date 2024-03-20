@@ -128,16 +128,53 @@ These prioritized tasks will be documented and tracked within Trello to ensure c
 * Persona 2: Jamie, a frequent passenger interested in utilizing points for rides.
 * Persona 3: Casey, a driver looking to efficiently post and manage their ride offerings.
 ### Testing Scenarios:
+
 **Alex (Unregistered User)**
 
 * Task: Use the platform to search for a ride without registering or logging in.
 * Criteria: Ease of access to the search feature, clarity of information presented, and whether the process encourages registration.
+
 **Jamie (Registered Passenger)**
 
 * Task 1: Earn points through various actions on the platform.
 * Task 2: Redeem points for a ride.
 * Criteria: Understandability of the points system, ease of earning and redeeming points, and satisfaction with the rewards.
+
 **Casey (Driver)**
 
 * Task: Post a new ride and view/manage posted rides.
 * Criteria: Efficiency of the ride posting process, ease of managing posted rides, and overall satisfaction with the driver dashboard.
+
+### Execution Phase
+
+**Methodology:**
+
+Conduct one-on-one remote testing sessions utilizing screen sharing and video conferencing tools. This setup allows for real-time observation and interaction with the participants as they complete their tasks.
+
+**Data Collection:**
+
+Use screen recording and note-taking to capture participants' interactions and feedback.
+Follow up with a structured interview to discuss their experience, focusing on any difficulties faced, suggestions for improvement, and overall satisfaction.
+
+**Analysis Phase**
+
+* **Feedback Compilation:**
+Gather all observations, interview responses, and screen recordings. Organize the data according to the testing scenarios and personas.
+
+**Identifying Themes:**
+Look for commonalities in the feedback to identify major usability issues, feature misunderstandings, and areas of user satisfaction or frustration.
+
+Prioritization:
+Prioritize the identified issues based on their impact on the user experience and the project's goals. This could involve categorizing issues as critical, high, medium, or low priority.
+
+Implementation Phase
+Action Plan:
+Develop a clear action plan to address the critical and high-priority issues. This plan should outline the steps needed, resources required, and a timeline for implementation.
+
+Documentation:
+Document the entire process, from planning to implementation. This documentation will serve as a valuable resource for future development phases and for understanding user needs and preferences more deeply.
+
+Reporting Phase
+Prepare a detailed report summarizing the methodology, findings, and planned actions. Share this report with stakeholders and use it as a basis for the next development sprints.
+
+By following this structured approach, you'll be able to conduct thorough user testing that not only assesses the usability of your new features but also contributes to the continual improvement of the RideConnect platform.
