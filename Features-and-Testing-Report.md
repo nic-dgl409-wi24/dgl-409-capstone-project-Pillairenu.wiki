@@ -161,20 +161,19 @@ Follow up with a structured interview to discuss their experience, focusing on a
 * **Feedback Compilation:**
 Gather all observations, interview responses, and screen recordings. Organize the data according to the testing scenarios and personas.
 
-**Identifying Themes:**
+* **Identifying Themes:**
 Look for commonalities in the feedback to identify major usability issues, feature misunderstandings, and areas of user satisfaction or frustration.
 
-Prioritization:
+* **Prioritization:**
 Prioritize the identified issues based on their impact on the user experience and the project's goals. This could involve categorizing issues as critical, high, medium, or low priority.
-
-Implementation Phase
-Action Plan:
+### Implementation Phase
+* **Action Plan:**
 Develop a clear action plan to address the critical and high-priority issues. This plan should outline the steps needed, resources required, and a timeline for implementation.
 
-Documentation:
+* **Documentation:**
 Document the entire process, from planning to implementation. This documentation will serve as a valuable resource for future development phases and for understanding user needs and preferences more deeply.
 
-Reporting Phase
+### Reporting Phase
 Prepare a detailed report summarizing the methodology, findings, and planned actions. Share this report with stakeholders and use it as a basis for the next development sprints.
 
-By following this structured approach, you'll be able to conduct thorough user testing that not only assesses the usability of your new features but also contributes to the continual improvement of the RideConnect platform.
+
