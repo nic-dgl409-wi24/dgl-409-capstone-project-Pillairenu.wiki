@@ -118,3 +118,26 @@ These prioritized tasks will be documented and tracked within Trello to ensure c
 
 ### Won't Have This Time
 * Real-Time Ride Sharing: Documented for future consideration. Keep notes on potential implementation strategies and user feedback related to this feature.
+# Planning the User Testing Round
+### Objectives:
+* Evaluate the usability and accessibility of new features (search without signup and points system).
+* Identify any usability issues within the overall application.
+* Assess the clarity and effectiveness of the user interface and user experience enhancements made since the last testing phase.
+### User Personas:
+* Persona 1: Alex, an unregistered user curious about the ride options available in their area.
+* Persona 2: Jamie, a frequent passenger interested in utilizing points for rides.
+* Persona 3: Casey, a driver looking to efficiently post and manage their ride offerings.
+### Testing Scenarios:
+**Alex (Unregistered User)**
+
+* Task: Use the platform to search for a ride without registering or logging in.
+* Criteria: Ease of access to the search feature, clarity of information presented, and whether the process encourages registration.
+**Jamie (Registered Passenger)**
+
+* Task 1: Earn points through various actions on the platform.
+* Task 2: Redeem points for a ride.
+* Criteria: Understandability of the points system, ease of earning and redeeming points, and satisfaction with the rewards.
+**Casey (Driver)**
+
+* Task: Post a new ride and view/manage posted rides.
+* Criteria: Efficiency of the ride posting process, ease of managing posted rides, and overall satisfaction with the driver dashboard.
