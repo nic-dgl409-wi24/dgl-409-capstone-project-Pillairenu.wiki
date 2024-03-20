@@ -110,7 +110,7 @@ These prioritized tasks will be documented and tracked within Trello to ensure c
 * Design event creation and listing interface.
 * Develop backend support for event management.
 
-### Event-Based Ride Booking
+**Event-Based Ride Booking**
 
 **Sub-tasks:**
 * Integrate event details with ride search and posting.
