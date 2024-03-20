@@ -77,58 +77,44 @@ As I approach the finalization phase of the RideConnect project, my objective is
 * Real-Time Ride Sharing: Although a valuable feature for enhancing the flexibility and spontaneity of ride-sharing, real-time ride sharing will not be included in this iteration of the app due to its complexity and the need to prioritize foundational features. This decision allows to focus on ensuring the stability and security of the core platform, with the possibility of revisiting real-time sharing in future updates.
 # Project Planning Framework Documentation
 These prioritized tasks will be documented and tracked within Trello to ensure clear visibility and self-accountability. I will assign each task to myself, setting deadlines based on a realistic assessment of my current workload and the project's timeline. Regular self-reviews will be conducted to assess progress, address any challenges, and adjust priorities as needed to remain on track for the successful finalization of the RideConnect project. The MoSCoW analysis has provided a clear roadmap for the remaining development phase, guiding my focus towards features that will deliver the most significant impact on the RideConnect platform's success.
-Must Have Tasks
-Admin Dashboard
+### Must Have Tasks
 
-Sub-tasks:
-Design the dashboard layout.
-Develop user activity tracking features.
-Implement ride posting management.
-Create user approval mechanisms.
-Deadline: [Specific Date]
-Notes: Focus on creating a functional interface before adding complexity.
-User Approval System
+**Admin Dashboard**
 
-Sub-tasks:
-Design approval workflow.
-Integrate approval system with user registration process.
-Deadline: [Specific Date]
-Notes: Ensure a balance between security and user convenience.
-Driver and Passenger Review System
+**Sub-tasks:**
+* Design the dashboard layout.
+* Develop user activity tracking features.
+* Implement ride posting management.
+* Create user approval mechanisms.
 
-Sub-tasks:
-Design the review system interface.
-Implement review submission and display functionalities.
-Test the review system for usability.
-Deadline: [Specific Date]
-Notes: Consider privacy and fairness in the review process.
-Should Have Tasks
-Kilometer-Based Point System
-Sub-tasks:
-Research and decide on a method for distance calculation.
-Design the points system and integration with user profiles.
-Implement and test the system.
-Deadline: [Specific Date]
-Notes: Prepare for scalability and potential edge cases.
-Could Have Tasks
-Event Posting
+**Driver and Passenger Review System**
 
-Sub-tasks:
-Design event creation and listing interface.
-Develop backend support for event management.
-Deadline: [Specific Date]
-Notes: Ensure simplicity in the event creation process.
-Event-Based Ride Booking
+**Sub-tasks:**
 
-Sub-tasks:
-Integrate event details with ride search and posting.
-Test the feature with mock events.
-Deadline: [Specific Date]
-Notes: Focus on user experience and ease of use.
-Won't Have This Time
-Real-Time Ride Sharing: Documented for future consideration. Keep notes on potential implementation strategies and user feedback related to this feature.
-Implementation and Time Management Tips
-Daily Goals: Set specific, achievable goals for each day to maintain steady progress.
-Weekly Reviews: Allocate time at the end of each week to review progress, adjust plans, and prepare for the next week.
-Flexibility: Be prepared to adjust your plans based on progress and any unforeseen challenges.
-Breaks and Well-being: Remember to schedule breaks and manage your well-being. Solo projects can be intense, and avoiding burnout is crucial.
+* Design the review system interface.
+* Implement review submission and display functionalities.
+* Test the review system for usability.
+
+**Kilometer-Based Point System**
+
+**Sub-tasks:**
+
+* Research and decide on a method for distance calculation.
+* Design the points system and integration with user profiles.
+* Implement and test the system.
+
+### Could Have Tasks
+**Event Posting**
+
+**Sub-tasks:**
+* Design event creation and listing interface.
+* Develop backend support for event management.
+
+### Event-Based Ride Booking
+
+**Sub-tasks:**
+* Integrate event details with ride search and posting.
+* Test the feature with mock events.
+
+### Won't Have This Time
+* Real-Time Ride Sharing: Documented for future consideration. Keep notes on potential implementation strategies and user feedback related to this feature.
