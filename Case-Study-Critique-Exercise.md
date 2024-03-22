@@ -57,7 +57,7 @@ The case study of CityRoutesHelp seems to lack the depth typically expected in s
 * Code snippets
 * Screenshots of the application
 
-### Proposed Improvements
+ ## Proposed Improvements
 In reviewing the example project "Shepherd Rent-A-Car," there is always room for improvements. Here are some potential suggestions:
 
 * User Testing and Accessibility Section: Although user feedback is mentioned, there could be a more detailed section dedicated to user testing, including methodologies, participant demographics, and accessibility considerations for individuals with disabilities.
