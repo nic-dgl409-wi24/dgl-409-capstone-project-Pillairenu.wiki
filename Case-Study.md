@@ -33,3 +33,9 @@ The presentation below will feature a curated selection of key deliverables from
 <kbd>![Customer journey map-Jordan](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/ef9b8d3c-e4e2-46d8-9306-57ae500658de)</kbd>
 ## Wireframes
 <kbd>![Group 1png](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/69511f9c-eeb8-4fb6-ab93-2e56a483097f)</kbd>
+
+## Mockups
+
+* [ADMIN FUNCTIONALITY](https://xd.adobe.com/view/d9bded12-9562-4da4-bcf0-fc8a2e9630c8-8cee/?fullscreen)
+* [DRIVER FUNCTIONALITY](https://xd.adobe.com/view/14affce4-0a70-46f3-8474-00b695a73e7a-41fc/?fullscreen)
+* [PASSENGER FUNCTIONALITY](https://xd.adobe.com/view/206e4ca5-858b-4785-ab78-c198a85ff4d2-753d/?fullscreen)
