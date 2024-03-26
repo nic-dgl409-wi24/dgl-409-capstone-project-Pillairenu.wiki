@@ -1,6 +1,8 @@
 # Project Title & Subtitle
+
 **Project Title:** RideConnect\
 **Subtitle:** Share, Save, Connect – Your Daily Commute Redefined!
+
 <kbd>![3e8a7f9ebcc (3)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/f6d93979-ea87-4b91-8008-37e6e4033033)</kbd>
 
 ## Project Type
