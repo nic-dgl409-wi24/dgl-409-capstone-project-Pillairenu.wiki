@@ -32,6 +32,9 @@ The presentation below will feature a curated selection of key deliverables from
 <kbd>![Jordan Johnson](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/4d77c89c-d74e-45af-8f35-7856beb3d843)</kbd>
 ## Customer Journey Map
 <kbd>![Customer journey map-Jordan](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/ef9b8d3c-e4e2-46d8-9306-57ae500658de)</kbd>
+## Mood board
+
+<kbd>![Moodboard](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/61a04f7c-2b7b-47d2-bea4-613953ed1e0a)</kbd>
 ## Wireframes
 <kbd>![Group 1png](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/69511f9c-eeb8-4fb6-ab93-2e56a483097f)</kbd>
 
