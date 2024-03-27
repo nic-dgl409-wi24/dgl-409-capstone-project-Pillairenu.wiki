@@ -25,7 +25,7 @@ The platform empowers users to share rides, save money, and contribute to a gree
 ## Design and Research Process
 The design and research process for RideConnect commenced with extensive research aimed at comprehending the specific needs and challenges faced by the target users. This involved analyzing demographic data, conducting user interviews, and studying existing transportation solutions. Utilizing the insights gathered, a series of essential design artifacts were developed, including user stories, personas, customer journey maps,Moodboard, wireframes, and mockups. These artifacts served as guiding principles throughout the design and development phases, ensuring that the final product effectively addressed user needs and pain points.
 
-The presentation below will feature a curated selection of key deliverables from the RideConnect project, including user stories, personas, a customer journey map, a moodboard, and the main wireframe and mockup. These artifacts will provide insights into the project's evolution, design process, and user experience, offering stakeholders a comprehensive understanding of RideConnect's development journey and value proposition.
+The presentation below will feature a curated selection of key deliverables from the RideConnect project, including user stories, personas, a customer journey map, a moodboard, and the main wireframe and mockup. These artifacts will provide insights into the project's evolution, design process, and user experience, offering a comprehensive understanding of RideConnect's development journey and value proposition.
 ###  USER STORY
 <kbd>![Screenshot 2024-02-13 103215](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/635e916a-0d4e-4c8b-8dd2-352b3622aec4)</kbd>
 ### USER PERSONA
@@ -43,3 +43,5 @@ The presentation below will feature a curated selection of key deliverables from
 * [ADMIN FUNCTIONALITY](https://xd.adobe.com/view/d9bded12-9562-4da4-bcf0-fc8a2e9630c8-8cee/?fullscreen)
 * [DRIVER FUNCTIONALITY](https://xd.adobe.com/view/14affce4-0a70-46f3-8474-00b695a73e7a-41fc/?fullscreen)
 * [PASSENGER FUNCTIONALITY](https://xd.adobe.com/view/206e4ca5-858b-4785-ab78-c198a85ff4d2-753d/?fullscreen)
+## Development Phase
+After dedicating weeks to researching, planning, and designing, the development phase of RideConnect began. Drawing upon my expertise in PHP, HTML, CSS, MySQL, and JavaScript, along with various JavaScript APIs learned during my college studies, I made the decision to implement these technologies in the development of RideConnect. Careful consideration was given to selecting the most suitable technologies that would align with the project requirements, facilitate efficient development, and ensure scalability and maintainability of the platform. With the technology stack identified, the development journey of RideConnect officially began, setting the stage for translating design concepts into functional code. 
