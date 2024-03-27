@@ -87,4 +87,4 @@ By adhering to a structured development process and leveraging the MVC architect
 
 **Model-View-Controller (MVC) separation**
 
-![MVC-sepration](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/7cc3c81e-99e3-42a9-ae75-56bc10ccbf43)
+<kbd>![MVC-sepration](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/7cc3c81e-99e3-42a9-ae75-56bc10ccbf43)</kbd>
