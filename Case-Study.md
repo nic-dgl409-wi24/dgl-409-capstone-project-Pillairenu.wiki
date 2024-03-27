@@ -85,9 +85,9 @@ Throughout the development process, I followed best coding practices and utilize
 
 By adhering to a structured development process and leveraging the MVC architecture, I was able to efficiently translate design concepts into functional code, leading to the successful implementation of RideConnect's core features and functionalities.
 
-**Model-View-Controller (MVC) separation**
-
 <kbd>![MVC-sepration](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/7cc3c81e-99e3-42a9-ae75-56bc10ccbf43)</kbd>
+*Model-View-Controller (MVC) separation*
+
 ### Features Implemented:
 
 **User and Driver Registration:** Implemented a secure registration process for both users and drivers, enhancing platform security and reliability.
