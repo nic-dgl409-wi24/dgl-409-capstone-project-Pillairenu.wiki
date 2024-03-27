@@ -116,14 +116,14 @@ By adhering to a structured development process and leveraging the MVC architect
 
 In the deployment phase, cPanel was selected as the platform for hosting and deploying the RideConnect application due to its user-friendly interface and robust features. The deployment process typically involves the following steps:
 
-Uploading Files: After finalizing the development and testing phases of MVP locally, the RideConnect application files, including HTML, CSS, JavaScript, PHP scripts, and any other assets, are uploaded to the cPanel hosting environment.
+**Uploading Files:** After finalizing the development and testing phases of MVP locally, the RideConnect application files, including HTML, CSS, JavaScript, PHP scripts, and any other assets, are uploaded to the cPanel hosting environment.
 
-Database Configuration: If MySQL is used as the database management system, the database configuration is set up within cPanel. This includes creating a new database, importing the database schema, and configuring user privileges.
+**Database Configuration:** If MySQL is used as the database management system, the database configuration is set up within cPanel. This includes creating a new database, importing the database schema, and configuring user privileges.
 
-Domain Configuration: The domain name associated with RideConnect is configured within cPanel, ensuring that users can access the application via a URL.
+**Domain Configuration:** The domain name associated with RideConnect is configured within cPanel, ensuring that users can access the application via a URL.
 
-File Permissions: Necessary file permissions are set to ensure that the application functions correctly and securely within the cPanel environment.
+**File Permissions:** Necessary file permissions are set to ensure that the application functions correctly and securely within the cPanel environment.
 
-Testing: A thorough testing process is conducted post-deployment to verify that the application functions as expected in the live environment.
+**Testing:** A thorough testing process is conducted post-deployment to verify that the application functions as expected in the live environment.
 
 To access the deployed RideConnect application,visit the following link: [RideConnect](https://dgl409.rpillai.imgd.ca/dgl-409-capstone-project-Pillairenu/)
