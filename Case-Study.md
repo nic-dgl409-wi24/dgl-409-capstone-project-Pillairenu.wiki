@@ -128,7 +128,7 @@ In the deployment phase, cPanel was selected as the platform for hosting and dep
 
 To access the deployed RideConnect application,visit the following link: [RideConnect](https://dgl409.rpillai.imgd.ca/dgl-409-capstone-project-Pillairenu/)
 ## Post-Deployment 
-After successful deployment, rigorous testing procedures were undertaken to ensure the smooth functioning and optimal performance of the RideConnect application. This encompassed comprehensive QA testing to identify and rectify any functional issues, UX testing to enhance user experience, performance and speed testing to optimize loading times, and accessibility testing to ensure inclusivity for all users.
+After successful deployment, rigorous testing procedures were undertaken to ensure the smooth functioning and optimal performance of the RideConnect application. This encompassed comprehensive QA testing to identify and rectify any functional issues, UX testing to enhance user experience, performance,  and speed testing to optimize loading times, Cross-Device Testing was performed on RideConnect to ensure its responsiveness across a range of devices and accessibility testing to ensure inclusivity for all users.
 ### QA Testing
 The first testing phase conducted post-deployment was QA Testing. During this phase, thorough checks were performed to ensure the quality and integrity of the RideConnect application. These checks included W3C HTML validation, W3CSS validation, and ESLint JavaScript validation. The objective was to verify that the code complied with industry standards and was free of errors, ensuring a seamless user experience.
 
