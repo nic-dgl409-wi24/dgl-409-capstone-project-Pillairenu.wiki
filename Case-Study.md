@@ -84,5 +84,7 @@ With the infrastructure set up, I began coding, implementing various features an
 Throughout the development process, I followed best coding practices and utilized efficient coding methodologies to ensure code quality, readability, and maintainability. Regular testing and debugging were performed to identify and resolve any issues or bugs, ensuring the stability and reliability of the application.
 
 By adhering to a structured development process and leveraging the MVC architecture, I was able to efficiently translate design concepts into functional code, leading to the successful implementation of RideConnect's core features and functionalities.
+
 **Model-View-Controller (MVC) separation**
+
 ![MVC-sepration](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/7cc3c81e-99e3-42a9-ae75-56bc10ccbf43)
