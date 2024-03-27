@@ -92,23 +92,23 @@ By adhering to a structured development process and leveraging the MVC architect
 
 **User and Driver Registration:** Implemented a secure registration process for both users and drivers, enhancing platform security and reliability.
 
-**User Authentication: **Streamlined user authentication with email verification and password encryption, ensuring secure access to user accounts.
+**User Authentication:** Streamlined user authentication with email verification and password encryption, ensuring secure access to user accounts.
 
 **Ride Posting by Drivers:** Enabled drivers to post rides with detailed information and integrated HERE Map API for route visualization.
 
 **User Dashboards:** Developed specialized dashboards for users and drivers to manage rides, bookings, and account settings efficiently.
 
-**Logout Functionality: **Implemented secure logout functionality to protect user accounts from unauthorized access.
+**Logout Functionality:** Implemented secure logout functionality to protect user accounts from unauthorized access.
 
 **Ride Booking for Passengers:** Facilitated passengers to book seats in available rides, catering to their travel needs seamlessly.
 
 **Home Page Design:** Designed a welcoming and informative landing page introducing RideConnect's concept and benefits to users.
 
-**HERE Map API Integration: **Integrated HERE Map API to enhance ride postings with clear route information for users.
+**HERE Map API Integration:** Integrated HERE Map API to enhance ride postings with clear route information for users.
 
 **JavaScript Form Validation:** Implemented real-time form validation and success messages to enhance user input experience.
 
 **Search Functionality:** Developed search functionality for users to filter and select rides based on specific locations.
 
-**Payment Method: **Introduced a points-based payment system to incentivize user engagement and app usage, rewarding users for ride bookings.
+**Payment Method:** Introduced a points-based payment system to incentivize user engagement and app usage, rewarding users for ride bookings.
 
