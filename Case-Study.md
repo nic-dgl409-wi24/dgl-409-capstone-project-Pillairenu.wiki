@@ -62,11 +62,15 @@ PHPMyAdmin facilitated database management with its user-friendly web interface,
 
 **Version Control:**
 GitHub was utilized for version control and collaboration, enabling efficient management of code changes, review of contributions, and tracking of issues.
+
 **Design Tools:**
 Adobe Photoshop, Adobe XD, and Adobe Illustrator were used for designing visual elements, creating mockups, wireframes, and other design assets essential for the project's user interface and experience.
+
 **Code Editor:**
 Visual Studio Code served as the code editor, providing extensive support for web technologies, debugging, and version control, enhancing developer productivity.
+
 **Project Management:**
 Trello and Toggl were employed for project management, offering flexible task and time tracking functionalities, aiding in maintaining project timelines and monitoring development efforts.
+
 **Deployment:**
 cPanel was chosen for deployment, providing a user-friendly interface and robust features for seamless hosting and management of the RideConnect application.
