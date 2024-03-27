@@ -77,7 +77,9 @@ cPanel was chosen for deployment, providing a user-friendly interface and robust
 
 
 
-<kbd>![solve-any-php-html-css-js-mysql-and-oracle-problems](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/2cf5d0c1-1ad6-490b-8ddb-4e233af7850c)</kbd>
+<kbd>
+![Group 1img](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/fbf3b0b0-d946-488c-9b43-326ed1753923)
+</kbd>
 
 
 ### Development Process:
