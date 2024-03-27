@@ -44,4 +44,29 @@ The presentation below will feature a curated selection of key deliverables from
 * [DRIVER FUNCTIONALITY](https://xd.adobe.com/view/14affce4-0a70-46f3-8474-00b695a73e7a-41fc/?fullscreen)
 * [PASSENGER FUNCTIONALITY](https://xd.adobe.com/view/206e4ca5-858b-4785-ab78-c198a85ff4d2-753d/?fullscreen)
 ## Development Phase
-After dedicating weeks to researching, planning, and designing, the development phase of RideConnect began. Drawing upon my expertise in PHP, HTML, CSS, MySQL, and JavaScript, along with various JavaScript APIs integrations learned during my college studies, I made the decision to implement these technologies in the development of RideConnect. With the technology stack identified, the development journey of RideConnect officially began, setting the stage for translating design concepts into functional code. 
+After dedicating weeks to researching, planning, and designing, the development phase of RideConnect began. Drawing upon my expertise in PHP, HTML, CSS, MySQL, and JavaScript, along with various JavaScript APIs integrations learned during my college studies, I made the decision to implement these technologies in the development of RideConnect. With the technology stack identified, the development journey of RideConnect officially began, setting the stage for translating design concepts into functional code.  Here's a detailed overview of Tech stack:
+
+### Technology Stack:
+
+**Frontend:**
+HTML, CSS, and JavaScript were utilized for crafting the frontend interface, providing a visually appealing and interactive user experience.
+
+**Backend:**
+PHP served as the primary server-side scripting language, integrated with MySQL for efficient database management, ensuring secure and scalable data storage and retrieval.
+
+**Development Environment:**
+XAMPP/MAMP was employed as the development environment, simplifying the setup by bundling PHP, MySQL, and Apache, allowing for easy local testing and development.
+
+**Database Management:**
+PHPMyAdmin facilitated database management with its user-friendly web interface, streamlining data administration tasks without requiring extensive command-line knowledge.
+
+**Version Control:**
+GitHub was utilized for version control and collaboration, enabling efficient management of code changes, review of contributions, and tracking of issues.
+**Design Tools:**
+Adobe Photoshop, Adobe XD, and Adobe Illustrator were used for designing visual elements, creating mockups, wireframes, and other design assets essential for the project's user interface and experience.
+**Code Editor:**
+Visual Studio Code served as the code editor, providing extensive support for web technologies, debugging, and version control, enhancing developer productivity.
+**Project Management:**
+Trello and Toggl were employed for project management, offering flexible task and time tracking functionalities, aiding in maintaining project timelines and monitoring development efforts.
+**Deployment:**
+cPanel was chosen for deployment, providing a user-friendly interface and robust features for seamless hosting and management of the RideConnect application.
