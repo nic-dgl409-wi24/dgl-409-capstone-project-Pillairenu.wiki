@@ -26,19 +26,19 @@ The platform empowers users to share rides, save money, and contribute to a gree
 The design and research process for RideConnect commenced with extensive research aimed at comprehending the specific needs and challenges faced by the target users. This involved analyzing demographic data, conducting user interviews, and studying existing transportation solutions. Utilizing the insights gathered, a series of essential design artifacts were developed, including user stories, personas, customer journey maps,Moodboard, wireframes, and mockups. These artifacts served as guiding principles throughout the design and development phases, ensuring that the final product effectively addressed user needs and pain points.
 
 The presentation below will feature a curated selection of key deliverables from the RideConnect project, including user stories, personas, a customer journey map, a moodboard, and the main wireframe and mockup. These artifacts will provide insights into the project's evolution, design process, and user experience, offering stakeholders a comprehensive understanding of RideConnect's development journey and value proposition.
-## USER STORY
+###  USER STORY
 <kbd>![Screenshot 2024-02-13 103215](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/635e916a-0d4e-4c8b-8dd2-352b3622aec4)</kbd>
-## USER PERSONA
+### USER PERSONA
 <kbd>![Jordan Johnson](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/4d77c89c-d74e-45af-8f35-7856beb3d843)</kbd>
-## Customer Journey Map
+### Customer Journey Map
 <kbd>![Customer journey map-Jordan](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/ef9b8d3c-e4e2-46d8-9306-57ae500658de)</kbd>
-## Mood board
+### Mood board
 
 <kbd>![Moodboard](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/61a04f7c-2b7b-47d2-bea4-613953ed1e0a)</kbd>
-## Wireframes
+### Wireframes
 <kbd>![Group 1png](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/69511f9c-eeb8-4fb6-ab93-2e56a483097f)</kbd>
 
-## Mockups
+### Mockups
 
 * [ADMIN FUNCTIONALITY](https://xd.adobe.com/view/d9bded12-9562-4da4-bcf0-fc8a2e9630c8-8cee/?fullscreen)
 * [DRIVER FUNCTIONALITY](https://xd.adobe.com/view/14affce4-0a70-46f3-8474-00b695a73e7a-41fc/?fullscreen)
