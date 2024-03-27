@@ -74,13 +74,7 @@ Trello and Toggl were employed for project management, offering flexible task an
 
 **Deployment:**
 cPanel was chosen for deployment, providing a user-friendly interface and robust features for seamless hosting and management of the RideConnect application.
-
-
-
-<kbd>
-![Group 1img](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/fbf3b0b0-d946-488c-9b43-326ed1753923)
-</kbd>
-
+<kbd>![Group 1img (1)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/722d79a0-c65c-4495-a55b-5780aea5d95f)</kbd>
 
 ### Development Process:
 The development process for RideConnect began with the setup of the development environment and the establishment of essential project structures. This involved installing XAMPP for local development and setting up a GitHub repository for version control. 
