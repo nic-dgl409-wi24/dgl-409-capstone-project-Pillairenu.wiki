@@ -131,7 +131,8 @@ To access the deployed RideConnect application,visit the following link: [RideCo
 After successful deployment, rigorous testing procedures were undertaken to ensure the smooth functioning and optimal performance of the RideConnect application. This encompassed comprehensive QA testing to identify and rectify any functional issues, UX testing to enhance user experience, performance and speed testing to optimize loading times, and accessibility testing to ensure inclusivity for all users.
 ### QA Testing
 checks were performed to ensure the quality and integrity of the RideConnect application. These checks included W3C HTML validation, W3CSS validation, and ESLint JavaScript validation. The objective was to verify that the code complied with industry standards and was free of errors, ensuring a seamless user
-<kbd>![html-validation-1](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/bb14e2d2-0ae5-4247-bddb-fc39a61c26e5)
- experience.
 
-![css-validation](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/c9d4a4a4-b151-4beb-abf0-b711e510b64f)</kbd>
+<kbd>![html-validation-1](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/bb14e2d2-0ae5-4247-bddb-fc39a61c26e5)
+ experience.</kbd>
+
+<kbd>![css-validation](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/c9d4a4a4-b151-4beb-abf0-b711e510b64f)</kbd>
