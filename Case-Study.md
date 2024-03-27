@@ -127,3 +127,4 @@ In the deployment phase, cPanel was selected as the platform for hosting and dep
 **Testing:** A thorough testing process is conducted post-deployment to verify that the application functions as expected in the live environment.
 
 To access the deployed RideConnect application,visit the following link: [RideConnect](https://dgl409.rpillai.imgd.ca/dgl-409-capstone-project-Pillairenu/)
+Post-Deployment Testing
