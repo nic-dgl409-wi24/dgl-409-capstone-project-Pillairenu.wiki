@@ -55,7 +55,7 @@ HTML, CSS, and JavaScript were utilized for crafting the frontend interface, pro
 PHP served as the primary server-side scripting language, integrated with MySQL for efficient database management, ensuring secure and scalable data storage and retrieval.
 
 **Development Environment:**
-XAMPP/MAMP was employed as the development environment, simplifying the setup by bundling PHP, MySQL, and Apache, allowing for easy local testing and development.
+XAMPP was employed as the development environment, simplifying the setup by bundling PHP, MySQL, and Apache, allowing for easy local testing and development.
 
 **Database Management:**
 PHPMyAdmin facilitated database management with its user-friendly web interface, streamlining data administration tasks without requiring extensive command-line knowledge.
@@ -74,3 +74,15 @@ Trello and Toggl were employed for project management, offering flexible task an
 
 **Deployment:**
 cPanel was chosen for deployment, providing a user-friendly interface and robust features for seamless hosting and management of the RideConnect application.
+### Development Process:
+The development process for RideConnect began with the setup of the development environment and the establishment of essential project structures. This involved installing XAMPP for local development and setting up a GitHub repository for version control. 
+
+Once the foundation was in place, I utilized PHPMyAdmin to create the necessary database tables and relationships, laying the groundwork for data storage and retrieval. Next, I organized the project using the Model-View-Controller (MVC) architectural pattern, ensuring a clear separation of concerns and maintainability.Then the routing system was then configured to handle incoming requests and direct them to the appropriate controller actions, facilitating smooth navigation within the application.
+
+With the infrastructure set up, I began coding, implementing various features and functionalities according to the outlined routes and controller actions. This involved creating controllers for different pages and actions, such as user registration, dashboard views, ride posting, and booking.
+
+Throughout the development process, I followed best coding practices and utilized efficient coding methodologies to ensure code quality, readability, and maintainability. Regular testing and debugging were performed to identify and resolve any issues or bugs, ensuring the stability and reliability of the application.
+
+By adhering to a structured development process and leveraging the MVC architecture, I was able to efficiently translate design concepts into functional code, leading to the successful implementation of RideConnect's core features and functionalities.
+**Model-View-Controller (MVC) separation**
+![MVC-sepration](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/7cc3c81e-99e3-42a9-ae75-56bc10ccbf43)
