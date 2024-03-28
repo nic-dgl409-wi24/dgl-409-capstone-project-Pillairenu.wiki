@@ -37,4 +37,5 @@ After the waiting period, I got access to the Clarity dashboard to explore analy
 After the waiting period, I accessed the Clarity dashboard to explore the generated heatmaps and other analytical data.
 ![clarity-heatmaps](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/d23d896f-23bf-49c5-b879-6bf9bbf0cae5)
 
+![clarity-heatmaps](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/2903d15a-a0d9-4b42-9040-653bbb4be195)
 
