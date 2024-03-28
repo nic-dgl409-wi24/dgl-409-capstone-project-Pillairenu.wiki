@@ -19,3 +19,10 @@
 
 * I observed the recordings of my lab partner's activity to understand how users interact with different features and functionalities of the website.
 * Following the data collection phase, I patiently waited for approximately one hour to allow Clarity to process the gathered data and generate insights.
+
+
+## Dashboard Exploration:
+
+After the waiting period, I got access to the Clarity dashboard to explore analytical data their.
+
+![clarity-dashboard](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/45132d6d-3f4a-4c71-9242-03809dffb93a)
