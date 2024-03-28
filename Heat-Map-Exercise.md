@@ -39,6 +39,9 @@ After the waiting period, I accessed the Clarity dashboard to explore the genera
 
 ![CLARITY-HEATMAP](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/a6ad852a-ff03-42fa-a1da-5edce2f90229)
 
+![Clarity-heatmap-2](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/d14936d1-6b8f-4b56-8844-03059cee8b6d)
+
+
 * Heatmap Overview: The heatmap indicates where users have clicked on the webpage. Hotter colors like red and yellow represent higher numbers of clicks, while cooler colors like blue represent fewer clicks.
 
 * Ranked Clicks: There are numbers associated with certain elements on the page, such as "1" on the hero image and "2" on the footer, which likely correspond to the sidebar on the left, ranking elements by the number of clicks they received.
