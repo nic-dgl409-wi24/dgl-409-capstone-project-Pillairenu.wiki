@@ -12,9 +12,8 @@
 
 ![clarity-screenshot](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/46d36f7a-70ff-4ecb-9a55-762a313e2d88)
 
+![clarit-1](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/3e445865-4f88-4c04-8a00-f2e2686092aa)
 
-![clarit-1](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/4e0448ce-fd18-4a97-9fbd-d305e42e261a)
-airenu/assets/113142647/7c01f0e2-3c22-41bb-a041-1d0790c8417d)
 
 ## Recording Analysis and Waiting for Insights:
 
