@@ -106,7 +106,7 @@ Since Clarity is either too slow or not meeting my needs, such as not providing 
 * Iterative Design: Apply findings from research, analytics, and device testing to make informed, iterative improvements to the site's layout and navigation.
 
 ### Result:
-The navigation is now streamlined and consistent across all devices, ensuring that users can find what they're looking for with minimal effort and clicks. The layout is touch-friendly, facilitating easy access on mobile devices, and the overall navigation experience meets the expectations and needs of our target audience, leading to an intuitive and satisfying user experience. I used the CSS grid and flexbox to make the layout fluid.
+Through thoughtful application of CSS grid and flexbox, I have achieved a fluid and adaptable layout, leading to a navigation experience that is both consistent and seamless across all devices. This approach has significantly reduced the effort and number of clicks required for users to locate their desired content, enhancing accessibility on mobile platforms. App's commitment to understanding and implementing user preferences has culminated in a navigation system that not only aligns with our audience's expectations but also enhances their overall interaction with our platform, making for a thoroughly intuitive and engaging user experience.
 
 ### Screenshots of Layout and Navigations
 
