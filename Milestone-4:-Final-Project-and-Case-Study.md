@@ -30,7 +30,11 @@ RideConnect represents a transformative approach to local travel, offering a com
 
 13. Passenger and Driver Rating Feature:This functionality allows both drivers and passengers to rate each other using a star rating system post-ride. 
 
+## Collecting Interaction Data with Microsoft Clarity
+
 ## Refining Project Elements
 
 ### SITEMAP
 ![SITEMAP](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/abdec24d-e53b-4f73-ad4c-974d2488c5ad)
+
+## Layout and Navigation
