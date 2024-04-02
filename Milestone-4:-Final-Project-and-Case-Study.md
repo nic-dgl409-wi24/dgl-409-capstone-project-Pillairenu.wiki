@@ -38,6 +38,7 @@ RideConnect represents a transformative approach to local travel, offering a com
 
 ### Performance Score
 **Score: 100/100**
+
 This perfect score indicates an exceptional user experience in terms of website speed and interactivity. With such a score, users are likely to experience minimal wait times, contributing to a positive perception of the website.
 
 ### JavaScript Errors
