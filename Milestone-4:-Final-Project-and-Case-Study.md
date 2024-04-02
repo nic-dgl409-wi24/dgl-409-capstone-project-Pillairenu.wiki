@@ -143,3 +143,11 @@ Through thoughtful application of CSS grid and flexbox, I have achieved a fluid 
 ![color-check](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/57451ff5-fb6f-4826-8fe1-2608d68e7369)
 
 ## User Feedback and Guidance
+
+
+### Approach:
+
+* This testing was dedicated to evaluating the User Experience (UX) to ensure the RideConnect application's usability and user satisfaction were up to standard. Real users participated in usability testing sessions that replicated common scenarios and tasks for both drivers and passengers. These sessions aimed to gather actionable feedback on how to enhance the application's visual appeal, navigation, and overall user journey.
+
+### Result:
+* Feedback from the UX testing sessions led to several actionable insights and recommendations. Key improvements were identified, such as the need to remove distracting animations, optimize form layouts with supportive images, and enlarge button sizes to improve visibility and ease of interaction. Solutions were also proposed to address content overflow issues, simplify dashboard navigation, and enhance the functionality of footer links. The idea of a points system was well-received, prompting plans to implement rewards for initial registration, ride bookings, and continuous usage to incentivize user engagement and loyalty. These insights are instrumental in refining the RideConnect application's design and functionality, aligning it more closely with user needs and preferences, and enhancing the overall user experience.
