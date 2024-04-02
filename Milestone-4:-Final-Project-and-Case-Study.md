@@ -112,6 +112,6 @@ The navigation is now streamlined and consistent across all devices, ensuring th
 
 ![navigation](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/f5e16aa2-6674-4ba4-a9f0-f016b4ff83cf)
 
-![mbile-navigation](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/d8cfc316-86f5-4fe8-a57b-fdc180be9123)
 
+![mbile-navigation](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/6b5b2e64-8cf8-48ce-9743-569bd213e8b1)
 
