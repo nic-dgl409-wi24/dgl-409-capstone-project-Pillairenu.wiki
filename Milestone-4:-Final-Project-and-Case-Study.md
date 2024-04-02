@@ -115,3 +115,7 @@ The navigation is now streamlined and consistent across all devices, ensuring th
 
 ![mbile-navigation](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/6b5b2e64-8cf8-48ce-9743-569bd213e8b1)
 
+## Visual Design:
+
+### Approach:
+* Choose a color palette that reflects my brand and design philosophy  which ensures good contrast for readability and accessibility.
