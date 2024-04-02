@@ -106,16 +106,31 @@ Despite the limitations encountered with Clarity's speed and coverage, valuable 
 * Iterative Design: Apply findings from research, analytics, and device testing to make informed, iterative improvements to the site's layout and navigation.
 
 ### Result:
-The navigation is now streamlined and consistent across all devices, ensuring that users can find what they're looking for with minimal effort and clicks. The layout is touch-friendly, facilitating easy access on mobile devices, and the overall navigation experience meets the expectations and needs of our target audience, leading to an intuitive and satisfying user experience.
+The navigation is now streamlined and consistent across all devices, ensuring that users can find what they're looking for with minimal effort and clicks. The layout is touch-friendly, facilitating easy access on mobile devices, and the overall navigation experience meets the expectations and needs of our target audience, leading to an intuitive and satisfying user experience. I used the CSS grid and flexbox to make the layout fluid.
 
 ### Screenshots of Layout and Navigations
 
-![navigation](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/f5e16aa2-6674-4ba4-a9f0-f016b4ff83cf)
-
+![Screenshot 2024-03-26 104035](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/b8d0c3cb-238d-44ab-9506-65914896076a)
 
 ![mbile-navigation](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/6b5b2e64-8cf8-48ce-9743-569bd213e8b1)
 
 ## Visual Design:
 
 ### Approach:
-* Choose a color palette that reflects my brand and design philosophy  which ensures good contrast for readability and accessibility.
+* Color palette:Choose a color palette that reflects my brand and design philosophy  which ensures good contrast for readability and accessibility.
+* Typography: Select typefaces that match my brand's tone and ensure they're legible across different devices and screen sizes.
+* Accessibility Checks: Use tools to test color contrast, font sizes, and overall readability for users with visual impairments.
+* User Feedback: Gather feedback from real users regarding the aesthetics and functionality of your visual design elements.
+
+### Result:
+* Generated a [Color pallate](https://coolors.co/9bcd39-333333-ea9010-40531b-ade25d)thatresonate with my brand's personality and message.Applied this palette consistently across my design to create a cohesive look.  
+
+* Got feedback on the color palette from the class usability testing,in which they were okay with the colors,fonts and font-sizes.
+
+* Used three google fonts across the application,Noto Sans,Righteoussans-serif, Merriweather serif consistenetly.
+
+* For color and appearance accessibility testing, tools like the WebAIM Color Contrast Checker were employed to ensure that text remains readable against background colors.  With a contrast ratio of 5.58:1, my design not only exceeds the Web Content Accessibility Guidelines (WCAG) minimum requirements for text readability but also emphasizes the dedication to inclusivity and accessibility. This thoughtful selection of colors reflects my eco-centric design philosophy, ensuring that app's digital presence is both aesthetically pleasing and accessible to a broad audience, including those with visual impairments. 
+
+### Screenshots 
+
+![color-check](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/57451ff5-fb6f-4826-8fe1-2608d68e7369)
