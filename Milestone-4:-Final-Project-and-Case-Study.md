@@ -91,9 +91,19 @@ Despite the limitations encountered with Clarity's speed and coverage, valuable 
 **Low Traffic, High Potential:** While the traffic to the site is currently low, the interactions that do take place are meaningful. This suggests that with more traffic, the potential for increased engagement and conversion is significant.
 
 
-## Refining Project Elements
+# Refining Project Elements
 
-### SITEMAP
+## SITEMAP
 ![SITEMAP](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/abdec24d-e53b-4f73-ad4c-974d2488c5ad)
 
 ## Layout and Navigation
+
+### Approach:
+
+* User Research: Engage with the target audience to gain insights into their navigation preferences and expectations from the site layout.
+* Analytics and Heatmaps: Utilize tools like Microsoft Clarity to monitor where users click, scroll, and spend their time, providing a clear picture of user engagement and potential areas of confusion.
+* Device Testing: Ensure navigation is responsive and accessible across various devices, particularly focusing on touch interactions and visibility on smaller screens.
+* Iterative Design: Apply findings from research, analytics, and device testing to make informed, iterative improvements to the site's layout and navigation.
+
+### Result:
+The navigation is now streamlined and consistent across all devices, ensuring that users can find what they're looking for with minimal effort and clicks. The layout is touch-friendly, facilitating easy access on mobile devices, and the overall navigation experience meets the expectations and needs of our target audience, leading to an intuitive and satisfying user experience.
