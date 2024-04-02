@@ -141,3 +141,5 @@ Through thoughtful application of CSS grid and flexbox, I have achieved a fluid 
 ### Screenshots 
 
 ![color-check](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/57451ff5-fb6f-4826-8fe1-2608d68e7369)
+
+## User Feedback and Guidance
