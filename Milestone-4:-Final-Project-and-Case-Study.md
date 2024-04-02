@@ -107,3 +107,11 @@ Despite the limitations encountered with Clarity's speed and coverage, valuable 
 
 ### Result:
 The navigation is now streamlined and consistent across all devices, ensuring that users can find what they're looking for with minimal effort and clicks. The layout is touch-friendly, facilitating easy access on mobile devices, and the overall navigation experience meets the expectations and needs of our target audience, leading to an intuitive and satisfying user experience.
+
+### Screenshots of Layout and Navigations
+
+![navigation](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/f5e16aa2-6674-4ba4-a9f0-f016b4ff83cf)
+
+![mbile-navigation](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/d8cfc316-86f5-4fe8-a57b-fdc180be9123)
+
+
