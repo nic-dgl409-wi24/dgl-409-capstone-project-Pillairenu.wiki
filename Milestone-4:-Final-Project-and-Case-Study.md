@@ -56,6 +56,29 @@ While the primary engagement points reflect well on the website's design, there 
 **Find a ride Page Analysis:**
 ![clarity-search ride](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/38363c01-c9ac-46a9-83f3-ff6d3cd322f1)
 The heatmap insights reveal a user base actively engaged with key functionalities, such as searching for and viewing trip details. This reflects a strong interest in the service offerings. Nevertheless, a noticeable decline in engagement toward the bottom of the page suggests that either users are finding what they need earlier on or that the lower page content needs to be more compelling. The frequent interactions with the 'Sign In' button highlight a clear readiness among users to proceed towards using the service, showcasing a promising conversion potential.
+
+**Passenger Dashboard Analysis:**
+
+![clarity-dashboard](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/69903668-c084-44fc-ad78-4bfe9b51c726)
+
+The Clarity heatmap insights for the RideConnect dashboard indicate that, while the traffic is low with only two users visiting the page, the user experience for those who did visit appears to be positive. Both users engaged substantially with the page, scrolling down to 80% of its content, and interacted with the primary calls to action — the 'Find' button and 'Find a Ride' link. Importantly, the absence of dead, rage, or error clicks suggests a smooth user experience without noticeable issues or frustrations.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## Refining Project Elements
 
 ### SITEMAP
