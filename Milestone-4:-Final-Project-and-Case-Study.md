@@ -53,7 +53,7 @@ The Clarity heatmap analysis for RideConnect has provided valuable insights into
 
 While the primary engagement points reflect well on the website's design, there is an observed lack of interaction with other elements like the main menu, social media icons, and testimonials. This could be an opportunity to further enhance the visibility and appeal of these features to promote broader engagement.
 
-**Find a ride:**
+**Find a ride Page Analysis:**
 ![clarity-search ride](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/38363c01-c9ac-46a9-83f3-ff6d3cd322f1)
 The heatmap insights reveal a user base actively engaged with key functionalities, such as searching for and viewing trip details. This reflects a strong interest in the service offerings. Nevertheless, a noticeable decline in engagement toward the bottom of the page suggests that either users are finding what they need earlier on or that the lower page content needs to be more compelling. The frequent interactions with the 'Sign In' button highlight a clear readiness among users to proceed towards using the service, showcasing a promising conversion potential.
 ## Refining Project Elements
