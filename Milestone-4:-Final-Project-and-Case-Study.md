@@ -78,7 +78,7 @@ The Clarity heatmap insights for the RideConnect dashboard indicate that, while 
 
 Since Clarity is either too slow or not meeting my needs, such as not providing heatmaps for all pages, I have had to consider supplementing it with other analytics tools or user testing methods, like PageSpeed Insights, GTmetrix, WebAIM, and W3C validators for HTML and CSS.
 
-Despite the limitations encountered with Clarity's speed and coverage, valuable insights have been gleaned from the data available:
+### Valuable insights from clarity
 
 **User Engagement:** There's an evident user interaction with primary features like the 'Find' button and sign-in options, suggesting that the calls to action are effectively capturing user attention.
 
