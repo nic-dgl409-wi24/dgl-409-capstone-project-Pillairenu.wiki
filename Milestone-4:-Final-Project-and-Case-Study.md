@@ -1,0 +1,31 @@
+# Project-RideConnect
+
+## Project Overview
+RideConnect represents a transformative approach to local travel, offering a community-driven platform specifically designed to tackle transportation challenges within the Comox Valley, Courtenay, and Campbell River regions. It is an innovative ride-sharing app that reimagines the concept of community-based travel. Unlike traditional ride-sharing services, RideConnect is designed around a peer-to-peer model that allows regular community members to share their extra seats with others who are heading in the same direction. This project is not just about getting from point A to point B but about fostering connections, building community, and promoting sustainable travel habits. This revolutionary app serves as a comprehensive solution, nurturing local connectivity by delivering an alternative transportation option that is not only cost-effective and reliable but also champions environmental sustainability. RideConnect is built with user-centric features, an efficient admin panel, and a strong emphasis on security, ensuring a seamless and safe user experience. The platform's mission extends beyond fulfilling immediate transportation needs; it is committed to fostering a more interconnected, innovative, and environmentally conscious local transportation ecosystem. The target audience includes local residents and commuters seeking reliable and flexible transportation solutions.
+
+## Final Features:
+1. User and Driver Registration: Facilitates both drivers and passengers to sign up by providing essential details, enhancing the platform's security and reliability.
+
+2. User Sign-up and Authentication: Streamlines the sign-up process with email verification and implements a secure login mechanism with password encryption.
+
+3. Ride Posting by Drivers: Drivers can post rides, including comprehensive details like departure, arrival, timings, and available seats, integrated with HERE Map API for route visualization.
+
+4. User Dashboards: Specialized dashboards for drivers and passengers to manage rides, bookings, and personal account details.
+
+5. Logout Functionality: Ensures users can securely log out, maintaining the platform's security.
+
+6. Ride Booking for Passengers: Allows passengers to book seats in available rides, accommodating their travel needs.
+
+7. Home Page: Introduces RideConnect's concept, benefits, and user guidance through a welcoming and informative landing page.
+
+8. HERE Map API Integration: Augments ride postings with clear, visual route information, leveraging HERE Map API.
+
+9. JavaScript and HTML Form Validation and Success Messages: Improves user input experience with real-time form validation and feedback.
+
+10. Search Functionality: Streamlines ride selection by allowing users to search and filter rides based on specific locations.
+
+11. Payment Method: Introduces a points-based payment system to foster user engagement and app usage, rewarding users with points for ride bookings.
+
+12. Mark as Completed Feature: This feature enables drivers to update the status of a ride to "completed" after reaching the destination. 
+
+13. Passenger and Driver Rating Feature:This functionality allows both drivers and passengers to rate each other using a star rating system post-ride. 
