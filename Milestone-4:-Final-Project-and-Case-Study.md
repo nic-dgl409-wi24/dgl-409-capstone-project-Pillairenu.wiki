@@ -70,12 +70,19 @@ The Clarity heatmap insights for the RideConnect dashboard indicate that, while 
 <kbd>![Clarity-popular pages](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/1b4d4e4f-22f8-40a5-b7b0-7aaf582b63f1)</kbd>
 
 
+Since Clarity is either too slow or not meeting my needs, such as not providing heatmaps for all pages, I have had to consider supplementing it with other analytics tools or user testing methods, like PageSpeed Insights, GTmetrix, WebAIM, and W3C validators for HTML and CSS.
 
+Despite the limitations encountered with Clarity's speed and coverage, valuable insights have been gleaned from the data available:
 
+**User Engagement:** There's an evident user interaction with primary features like the 'Find' button and sign-in options, suggesting that the calls to action are effectively capturing user attention.
 
+**Smooth User Experience: **The absence of dead or error clicks indicates that users have had a seamless experience on the pages they visited, with no apparent frustrations or obstacles.
 
+**Scrolling Behavior:** Users have been scrolling through to significant depths on the pages they visit (**up to 80% of the page content)**, which implies that the content is engaging enough to keep their interest.
 
+**Focused Interaction:** Engagement with specific features like 'Find a Ride' and viewing trip details points to a user base that is actively exploring the service offerings, signaling a clear user intent.
 
+**Low Traffic, High Potential:** While the traffic to the site is currently low, the interactions that do take place are meaningful. This suggests that with more traffic, the potential for increased engagement and conversion is significant.
 
 ## Refining Project Elements
 
