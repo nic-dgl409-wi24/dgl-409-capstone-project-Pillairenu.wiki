@@ -36,15 +36,15 @@ RideConnect represents a transformative approach to local travel, offering a com
 
 ![CLARITY-PERFORMANCE](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/77aeae85-31c7-4616-9136-730b723f1de4)
 
-### Performance Score
+### Performance Score:
 **Score: 100/100**
 
 This perfect score indicates an exceptional user experience in terms of website speed and interactivity. With such a score, users are likely to experience minimal wait times, contributing to a positive perception of the website.
 
-### No JavaScript Errors
+### No JavaScript Errors:
 The dashboard indicates no JavaScript errors, which is indicative of robust technical performance. This lack of errors contributes to user trust and reduces the likelihood of user frustration due to technical issues.
 
-### HeatMap Analysis
+### HeatMap Analysis:
 
 **Home Page Analysis:**
 ![clarity-home](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/3852fae7-3618-4dbe-8b5e-f75a8afdd19a)
