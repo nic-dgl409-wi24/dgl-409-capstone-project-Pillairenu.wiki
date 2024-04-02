@@ -47,6 +47,8 @@ The dashboard indicates no JavaScript errors, which is indicative of robust tech
 ### HeatMap Analysis:
 
 **Home Page Analysis:**
+
+
 <kbd>![clarity-home](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/3852fae7-3618-4dbe-8b5e-f75a8afdd19a)</kbd>
 
 The Clarity heatmap analysis for RideConnect has provided valuable insights into user behavior, indicating a keen interest in the platform's core services. Notably, the 'Driver' and 'Find' buttons have garnered clicks from desktop users, clearly showing user engagement with the critical functionalities of the ride-sharing service. Furthermore, the active interaction with the 'SIGN UP NOW' button at the bottom of the page is particularly encouraging, demonstrating a high intent among visitors to join the platform.
@@ -54,12 +56,16 @@ The Clarity heatmap analysis for RideConnect has provided valuable insights into
 While the primary engagement points reflect well on the website's design, there is an observed lack of interaction with other elements like the main menu, social media icons, and testimonials. This could be an opportunity to further enhance the visibility and appeal of these features to promote broader engagement.
 
 **Find a ride Page Analysis:**
+
 <kbd>![clarity-search ride](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/38363c01-c9ac-46a9-83f3-ff6d3cd322f1)</kbd>
+
+
 The heatmap insights reveal a user base actively engaged with key functionalities, such as searching for and viewing trip details. This reflects a strong interest in the service offerings. Nevertheless, a noticeable decline in engagement toward the bottom of the page suggests that either users are finding what they need earlier on or that the lower page content needs to be more compelling. The frequent interactions with the 'Sign In' button highlight a clear readiness among users to proceed towards using the service, showcasing a promising conversion potential.
 
 **Passenger Dashboard Analysis:**
 
 <kbd>![clarity-dashboard](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/69903668-c084-44fc-ad78-4bfe9b51c726)</kbd>
+
 
 The Clarity heatmap insights for the RideConnect dashboard indicate that, while the traffic is low with only two users visiting the page, the user experience for those who did visit appears to be positive. Both users engaged substantially with the page, scrolling down to 80% of its content, and interacted with the primary calls to action — the 'Find' button and 'Find a Ride' link. Importantly, the absence of dead, rage, or error clicks suggests a smooth user experience without noticeable issues or frustrations.
 
@@ -76,13 +82,14 @@ Despite the limitations encountered with Clarity's speed and coverage, valuable 
 
 **User Engagement:** There's an evident user interaction with primary features like the 'Find' button and sign-in options, suggesting that the calls to action are effectively capturing user attention.
 
-**Smooth User Experience: **The absence of dead or error clicks indicates that users have had a seamless experience on the pages they visited, with no apparent frustrations or obstacles.
+**Smooth User Experience:** The absence of dead or error clicks indicates that users have had a seamless experience on the pages they visited, with no apparent frustrations or obstacles.
 
 **Scrolling Behavior:** Users have been scrolling through to significant depths on the pages they visit (**up to 80% of the page content)**, which implies that the content is engaging enough to keep their interest.
 
 **Focused Interaction:** Engagement with specific features like 'Find a Ride' and viewing trip details points to a user base that is actively exploring the service offerings, signaling a clear user intent.
 
 **Low Traffic, High Potential:** While the traffic to the site is currently low, the interactions that do take place are meaningful. This suggests that with more traffic, the potential for increased engagement and conversion is significant.
+
 
 ## Refining Project Elements
 
