@@ -64,12 +64,10 @@ The heatmap insights reveal a user base actively engaged with key functionalitie
 The Clarity heatmap insights for the RideConnect dashboard indicate that, while the traffic is low with only two users visiting the page, the user experience for those who did visit appears to be positive. Both users engaged substantially with the page, scrolling down to 80% of its content, and interacted with the primary calls to action — the 'Find' button and 'Find a Ride' link. Importantly, the absence of dead, rage, or error clicks suggests a smooth user experience without noticeable issues or frustrations.
 
 
+**Popular Heat Maps**
 
 
-
-
-
-
+<kbd>![Clarity-popular pages](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/1b4d4e4f-22f8-40a5-b7b0-7aaf582b63f1)</kbd>
 
 
 
