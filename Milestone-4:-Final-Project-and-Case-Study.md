@@ -32,6 +32,10 @@ RideConnect represents a transformative approach to local travel, offering a com
 
 ## Collecting Interaction Data with Microsoft Clarity
 
+### Performance Overview:
+
+![CLARITY-PERFORMANCE](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/77aeae85-31c7-4616-9136-730b723f1de4)
+
 ## Refining Project Elements
 
 ### SITEMAP
