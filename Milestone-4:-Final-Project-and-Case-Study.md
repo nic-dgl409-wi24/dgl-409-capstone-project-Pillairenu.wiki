@@ -119,7 +119,6 @@ Through thoughtful application of CSS grid and flexbox, I have achieved a fluid 
 ### Approach:
 * Color palette:Choose a color palette that reflects my brand and design philosophy  which ensures good contrast for readability and accessibility.
 * Typography: Select typefaces that match my brand's tone and ensure they're legible across different devices and screen sizes.
-* Accessibility Checks: Use tools to test color contrast, font sizes, and overall readability for users with visual impairments.
 * User Feedback: Gather feedback from real users regarding the aesthetics and functionality of your visual design elements.
 
 ### Result:
@@ -130,6 +129,13 @@ Through thoughtful application of CSS grid and flexbox, I have achieved a fluid 
 
 * Integrated three Google fonts—Noto Sans, Righteous, and Merriweather—across the application to maintain consistency and support our visual narrative.
 
+
+## Accessibility 
+
+### Approach:
+* Accessibility Checks: Use tools to test color contrast, font sizes, and overall readability for users with visual impairments.
+
+### Result:
 * Employed accessibility testing tools, such as WebAIM's Color Contrast Checker, to ensure optimal readability against our chosen background colors. Achieving a contrast ratio of 5.58:1 signifies our design surpasses WCAG's recommendations for text clarity, underscoring our commitment to making our digital presence accessible and engaging for all users, reflecting our eco-conscious design philosophy.
 
 ### Screenshots 
