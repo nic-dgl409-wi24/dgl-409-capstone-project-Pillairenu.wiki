@@ -44,7 +44,12 @@ This perfect score indicates an exceptional user experience in terms of website 
 ### JavaScript Errors
 The dashboard indicates no JavaScript errors, which is indicative of robust technical performance. This lack of errors contributes to user trust and reduces the likelihood of user frustration due to technical issues.
 
+### HeatMap Analysis
 
+**Home Page Analysis:**
+![clarity-home](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/3852fae7-3618-4dbe-8b5e-f75a8afdd19a)
+
+The Clarity heatmap analysis for RideConnect has provided valuable insights into user behavior, indicating a keen interest in the platform's core services. Notably, the 'Driver' and 'Find' buttons have garnered clicks from desktop users, clearly showing user engagement with the critical functionalities of the ride-sharing service. Furthermore, the active interaction with the 'SIGN UP NOW' button at the bottom of the page is particularly encouraging, demonstrating a high intent among visitors to join the platform.
 
 ## Refining Project Elements
 
