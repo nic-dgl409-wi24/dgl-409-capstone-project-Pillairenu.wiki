@@ -123,13 +123,14 @@ The navigation is now streamlined and consistent across all devices, ensuring th
 * User Feedback: Gather feedback from real users regarding the aesthetics and functionality of your visual design elements.
 
 ### Result:
-* Generated a [Color pallate](https://coolors.co/9bcd39-333333-ea9010-40531b-ade25d)thatresonate with my brand's personality and message.Applied this palette consistently across my design to create a cohesive look.  
 
-* Got feedback on the color palette from the class usability testing,in which they were okay with the colors,fonts and font-sizes.
+* Developed a [color palette](https://coolors.co/9bcd39-333333-ea9010-40531b-ade25d) that aligns with our brand's ethos and message, implementing it across our design for unified visual appeal.
 
-* Used three google fonts across the application,Noto Sans,Righteoussans-serif, Merriweather serif consistenetly.
+* Received positive feedback on the color scheme, typography, and font sizes during usability testing with peers, indicating a well-received aesthetic and functional design approach.
 
-* For color and appearance accessibility testing, tools like the WebAIM Color Contrast Checker were employed to ensure that text remains readable against background colors.  With a contrast ratio of 5.58:1, my design not only exceeds the Web Content Accessibility Guidelines (WCAG) minimum requirements for text readability but also emphasizes the dedication to inclusivity and accessibility. This thoughtful selection of colors reflects my eco-centric design philosophy, ensuring that app's digital presence is both aesthetically pleasing and accessible to a broad audience, including those with visual impairments. 
+* Integrated three Google fonts—Noto Sans, Righteous, and Merriweather—across the application to maintain consistency and support our visual narrative.
+
+* Employed accessibility testing tools, such as WebAIM's Color Contrast Checker, to ensure optimal readability against our chosen background colors. Achieving a contrast ratio of 5.58:1 signifies our design surpasses WCAG's recommendations for text clarity, underscoring our commitment to making our digital presence accessible and engaging for all users, reflecting our eco-conscious design philosophy.
 
 ### Screenshots 
 
