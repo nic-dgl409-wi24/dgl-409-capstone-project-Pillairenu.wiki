@@ -165,10 +165,10 @@ Cross-Device Testing was conducted on RideConnect to ensure responsiveness acros
 ### Result:
 <kbd>![Screenshot 2024-03-26 230429](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/9cee45eb-87b2-41f3-bc7f-347380f8a815)</kbd>
 
-## Performance and Speed Testing
+## Performance 
 
 ### Approach:
-The performance and speed testing was done by Google's PageSpeed Insights tool. The analysis revealed several optimization opportunities, such as image formatting, resource loading, and minimizing JavaScript and CSS. Accessibility enhancements were identified to improve contrast ratios and link semantics for users relying on assistive technologies. Best practices recommendations included implementing Content Security Policy to mitigate XSS attacks, reviewing JavaScript libraries for security vulnerabilities, and addressing missing meta descriptions and invalid robots.txt files to enhance search engine visibility. Overall, the performance and speed testing provided valuable insights for optimizing the application's performance and ensuring a seamless user experience.
+The performance analysing was done by Google's PageSpeed Insights tool. The analysis revealed several optimization opportunities, such as image formatting, resource loading, and minimizing JavaScript and CSS. Accessibility enhancements were identified to improve contrast ratios and link semantics for users relying on assistive technologies. Best practices recommendations included implementing Content Security Policy to mitigate XSS attacks, reviewing JavaScript libraries for security vulnerabilities, and addressing missing meta descriptions and invalid robots.txt files to enhance search engine visibility. Overall, the performance and speed testing provided valuable insights for optimizing the application's performance and ensuring a seamless user experience.
 
 ### Result:
 <kbd>![Screenshot 2024-03-26 222808](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/02bc3b23-9d4e-4221-af95-6bc6e99804a8)<
