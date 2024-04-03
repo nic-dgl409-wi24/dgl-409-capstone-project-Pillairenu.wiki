@@ -175,13 +175,14 @@ The performance and speed testing was done by Google's PageSpeed Insights tool. 
 /kbd>
 
 
-![Screenshot 2024-04-02 211427](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/7bea5329-f81a-4cf0-b546-3bae97a914ff)
+<kbd>![Screenshot 2024-04-02 211427](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/7bea5329-f81a-4cf0-b546-3bae97a914ff)<
+/kbd>
 
 
-## QA Testing
+## Error Handling
 
 ### Approach:
-The first testing phase conducted post-deployment was QA Testing. During this phase, thorough checks were performed to ensure the quality and integrity of the RideConnect application. These checks included W3C HTML validation, W3CSS validation, and ESLint JavaScript validation. The objective was to verify that the code complied with industry standards and was free of errors, ensuring a seamless user experience.
+Error handling included W3C HTML validation, W3CSS validation, and ESLint JavaScript validation. The objective was to verify that the code complied with industry standards and was free of errors, ensuring a seamless user experience.
 
 ### Result:
 <kbd>![html-validation-1](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/bb14e2d2-0ae5-4247-bddb-fc39a61c26e5)
