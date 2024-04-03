@@ -200,9 +200,18 @@ After the waiting period, I accessed the Clarity dashboard to explore the genera
 ### Learning from the Data:
 The data suggests that the top, bottom, and right side of the webpage are areas of interest and potential action for users. Optimizing these areas could improve user engagement and conversion. The main image and the hero text are points of user interest and could be better utilized as CTAs. Analyzing the frequency and location of clicks can guide improvements to site design and user experience, focusing efforts on what users are most interacting with.
 
+## Project: CSS Portfolio
 
-      
+### DASHBOARD ANALYSIS
 
+![screenshot (35)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/857c0866-ee7b-4457-bd41-442013f1e58c)
+
+### Sessions and User Engagement
+
+* Sessions: 3 sessions have been recorded in the last 3 days.
+* Pages per Session: The average pages per session are at 1, which indicates that users are not navigating beyond the initial page they land on.
+* Scroll Depth: Users have scrolled through 16.33% of the page content on average. This low percentage may suggest that either the content is not engaging enough to encourage further scrolling, or the information users are looking for is found at the top of the page.
+* Active Time Spent: Users spent an average of 29 seconds actively on the site, which is low and might indicate a lack of engagement or that the information provided is quickly consumed.
 
       
 
