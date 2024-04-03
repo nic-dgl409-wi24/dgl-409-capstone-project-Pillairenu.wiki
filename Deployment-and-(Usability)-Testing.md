@@ -101,3 +101,76 @@ Open a terminal or command prompt and run the following command to clone the rep
       * Using XAMPP's Apache Server: If you're running the application through XAMPP's Apache server, ensure your .htaccess file and Apache configuration are correctly set to handle URL rewrites and direct traffic to your application.
 
       * Direct PHP Server Use: The direct use of php -S localhost:8000 for testing simplifies the process but bypasses Apache. This method is excellent for quick testing but might not fully replicate the environment provided by XAMPP's Apache server.
+
+## Participating in User Testing for Class Projects
+
+This document outlines the user testing process for four projects listed below:
+
+1. Comox Valley Realty Navigator
+2. Wordpress Portfolio
+3. CSS Portfolio
+
+
+![projects-clarity](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/ae4b20fa-eb59-4c81-8935-7cbd4d98632d)
+
+### Project: Comox Valley Realty Navigator
+   
+    **Dashboard Analysis**
+    ![screenshot (34)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/ab5d78a8-df8c-43e4-ab3a-7d63b5257a16)
+    
+
+    **Sessions and User Engagement**
+      * Sessions: There were a total of 5 sessions, with some post-session exclusions.
+      * Pages per Session: On average, users visited 7.80 pages per session, indicating a good level of engagement with the site's content.
+      * Scroll Depth: Users scrolled through 65.10% of the page content on average, which suggests that most of the content is being viewed.
+      * Active Time Spent: The average active time spent is 24 seconds out of a 42-second max total time. This might indicate that while users are 
+        staying on the page for a reasonable amount of time, there could be room to engage them longer.
+    **User Overview**
+      * Live Users: There were no live users at the time of the screenshot.
+      * Unique Users: 2 unique users were recorded, with sessions split between new and returning users (60% new, 40% returning).
+   **Insights**
+
+      * Rage Clicks: No rage clicks were detected, suggesting that users are not experiencing frustration with unresponsive elements.
+      * Dead Clicks: No dead clicks were found, indicating that clickable elements are functioning correctly.
+      * Excessive Scrolling: Noted in 40% of sessions, this may indicate that users are looking for something they cannot easily find.
+      * Quick Backs: Occurred in 60% of sessions, which may indicate that users are not finding what they expected and are quickly returning to previous 
+        pages.
+   **Smart Events**
+      * Actions like 'Login', 'Sign up', and 'Submit form' are being tracked, with 'Login' being the most interacted with.
+      
+   **Browser, Device, and Operating System Usage**
+      * Browsers: 80% of sessions were from Chrome, and 20% from Firefox, indicating cross-browser usage.
+      * Devices and Operating Systems: Not visible in the screenshot but should be reviewed to ensure compatibility across platforms.
+   **Performance Overview**
+      * Performance Score: An excellent score of 97/100 indicates the site is performing well in terms of load times and interactivity.
+      * Largest Contentful Paint (LCP): The LCP is 0.68 seconds, which is a good result and below the 2.5-second benchmark for a good user experience.
+      * First Input Delay (FID): At 2ms, the FID is well within a good range, suggesting that the site is responsive to user inputs.
+      * Cumulative Layout Shift (CLS): The CLS score is 0.15, indicating some room for improvement to ensure stability as pages load.
+   **Popular Pages**
+      * The 'milestone_4/' page is the most visited, followed by various other pages, indicating that users are exploring multiple sections of the site.
+
+   **Javascript Errors**
+      * No JavaScript errors were recorded, which is excellent for user experience and site functionality.
+   **Recommendations Based on Analysis**
+      * Investigate excessive scrolling to improve content layout and accessibility.
+      * Understand the cause of quick backs to enhance user journey and content relevance.
+      * Continue monitoring for increased engagement and consider strategies to increase the active time spent on the site.
+      * Explore why certain pages are more popular and apply those insights to less visited pages.
+        Address the slight CLS to optimize visual stability.
+
+
+
+
+### Project: Wordpress Portfolio
+    URL: Wordpress Portfolio
+
+
+
+
+
+
+
+
+
+### Project: CSS Portfolio
+    URL: CSS Portfolio
