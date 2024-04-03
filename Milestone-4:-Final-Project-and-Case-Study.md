@@ -189,3 +189,13 @@ Error handling included W3C HTML validation, W3CSS validation, and ESLint JavaSc
  experience.</kbd>
 
 <kbd>![css-validation](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/c9d4a4a4-b151-4beb-abf0-b711e510b64f)</kbd>
+
+## Design Consistency
+
+### Approach:
+Creating a design system is a structured approach to ensuring design consistency across the app or website. This process involves defining a set of design standards, components, and rules that guide the development of a product to maintain visual and functional harmony. 
+
+### Result:
+<kbd>![Ride Connect Design System](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/0da874c8-9fdd-45d9-8f94-1b0dea320181)</kbd>
+
+
