@@ -113,9 +113,9 @@ This document outlines the user testing process for four projects listed below:
 
 ![projects-clarity](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/ae4b20fa-eb59-4c81-8935-7cbd4d98632d)
 
-### Project: Comox Valley Realty Navigator
+    ### Project: Comox Valley Realty Navigator
    
-    **Dashboard Analysis**
+    Dashboard Analysis
     
     ![screenshot (34)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/ab5d78a8-df8c-43e4-ab3a-7d63b5257a16)
     
