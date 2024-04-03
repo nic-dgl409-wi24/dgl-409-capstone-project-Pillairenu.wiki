@@ -57,10 +57,10 @@ Open a terminal or command prompt and run the following command to clone the rep
    
 4. Set Up the Database
 
-  * Launch PHPMyAdmin from the XAMPP control panel.
-  * Create a new database named rideconnect.
-  * Create a new user with appropriate permissions for rideconnect, and remember the username and password.
-  * Import the provided SQL file in the Database folder in repository to set up the database schema and initial data.
+   * Launch PHPMyAdmin from the XAMPP control panel.
+   * Create a new database named rideconnect.
+   * Create a new user with appropriate permissions for rideconnect, and remember the username and password.
+   * Import the provided SQL file in the Database folder in repository to set up the database schema and initial data.
 
 5. Configure the Project to Use the Database
    * Update the project's database configuration file with the database name (rideconnect), user, and password you created in the previous step.
