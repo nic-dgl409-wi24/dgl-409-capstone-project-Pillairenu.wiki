@@ -200,7 +200,7 @@ After the waiting period, I accessed the Clarity dashboard to explore the genera
 ### Learning from the Data:
 The data suggests that the top, bottom, and right side of the webpage are areas of interest and potential action for users. Optimizing these areas could improve user engagement and conversion. The main image and the hero text are points of user interest and could be better utilized as CTAs. Analyzing the frequency and location of clicks can guide improvements to site design and user experience, focusing efforts on what users are most interacting with.
 
-## Project: CSS Portfolio
+## Project: Wordpress Portfolio
 
 ### DASHBOARD ANALYSIS
 
@@ -237,12 +237,36 @@ The data suggests that the top, bottom, and right side of the webpage are areas 
 * JavaScript Errors: There are 0 JavaScript errors recorded, which is positive for the technical health of the site.      
 
 
-
+## Project: CSS Portfolio
       
+### DASHBOARD ANALYSIS     
 
+![screenshot (36)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/ea0584bf-4ede-4d40-8947-b2744e6537b3)
 
+### Sessions and User Engagement
+* Sessions: There has been 1 session, indicating very limited data to analyze.
+* Pages per Session: An average of 4 pages per session suggests that the user explored the site quite a bit during their visit.
+* Scroll Depth: The scroll depth is 100%, indicating that the user scrolled through the entire length of the page they visited.
+* Active Time Spent: The user spent 31 seconds actively engaged, which seems to be a decent amount of time given the limited context.
+### User Overview
+* Unique Users: Only 1 unique user is reported, which corresponds with the single session noted.
+* User Location: The user is from Canada.
+### Insights
+* Rage Clicks: No rage clicks were detected, implying that the user did not experience frustration due to unresponsive elements.
+* Dead Clicks: No dead clicks reported, which means there were no issues with clickable elements not functioning as expected.
+* Excessive Scrolling: There was no excessive scrolling, which can be seen as positive since the user didn't have to repeatedly scroll to find content.
+* Quick Backs: The 100% rate indicates that the user quickly navigated back from pages, which could suggest that the content on the pages visited was not what the user was expecting or that navigation was not intuitive.
 
-      
+### Smart Events and Referrer
+* Smart Events: No data available. Smart events have either not been set up or have not been triggered during the session.
+* Referrer: There was one session referred from dgl203.rpillai.imgd.ca, suggesting that internal linking or a specific campaign may have directed the user to the portfolio.
+### Browser
+* Browsers: The session was recorded using Chrome.
+### Performance Overview and Popular Pages
+* Performance Overview: No data available.
+* Popular Pages: The '/1c/' page was visited during the session.
+### JavaScript Errors
+* JavaScript Errors: No JavaScript errors were recorded, indicating the site is technically sound during the session.
 
 
       
