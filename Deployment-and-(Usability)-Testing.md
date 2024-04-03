@@ -268,9 +268,13 @@ The data suggests that the top, bottom, and right side of the webpage are areas 
 ### JavaScript Errors
 * JavaScript Errors: No JavaScript errors were recorded, indicating the site is technically sound during the session.
 
+## Address any issues
 
-      
+**Issue Identified: Misdirected Clicks on Non-Interactive Elements in Comox valley navigator project**
+Based on the heatmap data, users are clicking on the hero image and hero text, which indicates that they may expect these elements to be interactive. If these elements are not currently linked to anything or do not serve as calls to action (CTAs), users may be experiencing confusion or disappointment when their clicks do not yield results. This can lead to a frustrating user experience and may contribute to a higher bounce rate.      
 
+**First Iteration**
+Linked the hero image to the listings section of the site or it can linked to any other page that explains the unique value proposition of the Comox Valley Realty Navigator.
 
       
 
