@@ -123,7 +123,7 @@ Through thoughtful application of CSS grid and flexbox, I have achieved a fluid 
 
 ### Result:
 
-* Developed a [colorpalette](https://coolors.co/9bcd39-333333-ea9010-40531b-ade25d) that aligns with our brand's ethos and message, implementing it across our design for unified visual appeal.
+* Developed a [colorpalette](https://coolors.co/cfffb3-333333-ea9010-40531b-ade25d) that aligns with our brand's ethos and message, implementing it across our design for unified visual appeal.
 
 * Received positive feedback on the color scheme, typography, and font sizes during usability testing with peers, indicating a well-received aesthetic and functional design approach.
 
