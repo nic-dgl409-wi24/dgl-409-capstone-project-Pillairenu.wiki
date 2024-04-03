@@ -131,7 +131,12 @@ Dashboard Analysis
 
 * Live Users: There were no live users at the time of the screenshot.
 * Unique Users: 2 unique users were recorded, with sessions split between new and returning users (60% new, 40% returning).
+
 **Insights**
+* Rage Clicks: No rage clicks were detected, suggesting that users are not experiencing frustration with unresponsive elements.
+* Dead Clicks: No dead clicks were found, indicating that clickable elements are functioning correctly.
+* Excessive Scrolling: Noted in 40% of sessions, this may indicate that users are looking for something they cannot easily find.
+* Quick Backs: Occurred in 60% of sessions, which may indicate that users are not finding what they expected and are quickly returning to previous pages.
 **Smart Events**
 **Browser, Device, and Operating System Usage**
 **Performance Overview**
@@ -143,11 +148,7 @@ Dashboard Analysis
 
 
 
-      * Rage Clicks: No rage clicks were detected, suggesting that users are not experiencing frustration with unresponsive elements.
-      * Dead Clicks: No dead clicks were found, indicating that clickable elements are functioning correctly.
-      * Excessive Scrolling: Noted in 40% of sessions, this may indicate that users are looking for something they cannot easily find.
-      * Quick Backs: Occurred in 60% of sessions, which may indicate that users are not finding what they expected and are quickly returning to previous 
-        pages.
+      
 
 
       * Actions like 'Login', 'Sign up', and 'Submit form' are being tracked, with 'Login' being the most interacted with.
