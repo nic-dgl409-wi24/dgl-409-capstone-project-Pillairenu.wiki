@@ -213,7 +213,28 @@ The data suggests that the top, bottom, and right side of the webpage are areas 
 * Scroll Depth: Users have scrolled through 16.33% of the page content on average. This low percentage may suggest that either the content is not engaging enough to encourage further scrolling, or the information users are looking for is found at the top of the page.
 * Active Time Spent: Users spent an average of 29 seconds actively on the site, which is low and might indicate a lack of engagement or that the information provided is quickly consumed.
 
-      
+### User Overview
+* Unique Users: There have been 3 unique users, all of whom are new users, as indicated by the 100% new sessions metric.
+* Top User: One user, in particular, had 1 session and is from Canada.
+
+### Insights
+* Rage Clicks and Dead Clicks: There are no rage clicks or dead clicks recorded, which suggests there are no obvious issues with unresponsive elements or user frustration.
+* Excessive Scrolling: No instances of excessive scrolling were observed, matching the low scroll depth indicating users aren't searching up and down the page.
+* Quick Backs: With no quick backs, users aren't rapidly leaving the site, which is a positive indication.
+
+### Smart Events and Referrer
+* Smart Events & Referrer: No data available, indicating either a lack of events being tracked or no referrers contributing traffic during this period.
+
+### Browser and Devices
+* Browsers: 100% of sessions came from Chrome, so there is no data on cross-browser usage.
+
+### Performance Overview and Popular Pages
+
+* Performance Overview: No data available.
+* Popular Pages: The '/project1/' page is shown to be visited. However, given the low pages per session, it is likely the landing page.
+
+### JavaScript Errors
+* JavaScript Errors: There are 0 JavaScript errors recorded, which is positive for the technical health of the site.      
 
 
 
