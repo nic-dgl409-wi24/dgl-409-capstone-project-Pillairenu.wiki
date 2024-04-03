@@ -142,6 +142,7 @@ Through thoughtful application of CSS grid and flexbox, I have achieved a fluid 
 
 ![color-check](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/57451ff5-fb6f-4826-8fe1-2608d68e7369)
 
+
 ## User Feedback and Guidance
 
 
@@ -167,10 +168,15 @@ Cross-Device Testing was conducted on RideConnect to ensure responsiveness acros
 ## Performance and Speed Testing
 
 ### Approach:
-The third phase involved conducting performance and speed testing using Google's PageSpeed Insights tool. The analysis revealed several optimization opportunities, such as image formatting, resource loading, and minimizing JavaScript and CSS. Accessibility enhancements were identified to improve contrast ratios and link semantics for users relying on assistive technologies. Best practices recommendations included implementing Content Security Policy to mitigate XSS attacks, reviewing JavaScript libraries for security vulnerabilities, and addressing missing meta descriptions and invalid robots.txt files to enhance search engine visibility. Overall, the performance and speed testing provided valuable insights for optimizing the application's performance and ensuring a seamless user experience.
+The performance and speed testing was done by Google's PageSpeed Insights tool. The analysis revealed several optimization opportunities, such as image formatting, resource loading, and minimizing JavaScript and CSS. Accessibility enhancements were identified to improve contrast ratios and link semantics for users relying on assistive technologies. Best practices recommendations included implementing Content Security Policy to mitigate XSS attacks, reviewing JavaScript libraries for security vulnerabilities, and addressing missing meta descriptions and invalid robots.txt files to enhance search engine visibility. Overall, the performance and speed testing provided valuable insights for optimizing the application's performance and ensuring a seamless user experience.
 
 ### Result:
-<kbd>![Screenshot 2024-03-26 222808](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/02bc3b23-9d4e-4221-af95-6bc6e99804a8)</kbd>
+<kbd>![Screenshot 2024-03-26 222808](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/02bc3b23-9d4e-4221-af95-6bc6e99804a8)<
+/kbd>
+
+
+![Screenshot 2024-04-02 211427](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/7bea5329-f81a-4cf0-b546-3bae97a914ff)
+
 
 ## QA Testing
 
