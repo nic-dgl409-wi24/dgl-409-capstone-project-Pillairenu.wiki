@@ -25,3 +25,19 @@ _Project Image_
 
 ## Design and Research Process
 
+In the design and research phase of RideConnect, first I started the project with an in-depth analysis to understand the specific transportation needs and challenges faced by our target audience. Then, I carried out a series of user interviews with my classmates, who were all affected by the bus strikes. These discussions were crucial, providing me with direct insights into the everyday transportation difficulties encountered by residents.
+Following the analysis, I gained a clear understanding of the users' needs. Using this data, I developed user stories, personas, and customer journey maps, to accurately represent and address the requirements identified.
+
+![user-story](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/63736d29-547e-449b-b9a3-219531a7c989)
+_userstory_
+
+Following this, my next move was to create wireframes for RideConnect, focusing on the organization of information and the layout of various design elements such as navigation menus, content sections, and imagery. My objective was to align the platform with modern standards, ensuring full responsiveness and accessibility across a range of devices. To this end, I crafted wireframes that showcased the adaptability of the interface for desktop, tablet, and mobile screens, illustrating how each page could be optimized for different device types.
+
+![Wireframeswireframes](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/55595e82-0ed4-44db-b866-ac13db0ddb27)
+_wrireframes_
+
+Subsequently, I developed detailed mockups for RideConnect, catering to the unique functionalities required by  the three main user types: admin, driver, and passenger, using Adobe Xd. This step was essential for visualizing the specific features and user interface each role would interact with, bringing the conceptual aspects of the project to life.
+Check the Adobe Xd links below:
+* [ADMIN FUNCTIONALITY](https://xd.adobe.com/view/d9bded12-9562-4da4-bcf0-fc8a2e9630c8-8cee/?fullscreen)
+* [DRIVER FUNCTIONALITY](https://xd.adobe.com/view/14affce4-0a70-46f3-8474-00b695a73e7a-41fc/?fullscreen)
+* [PASSENGER FUNCTIONALITY](https://xd.adobe.com/view/206e4ca5-858b-4785-ab78-c198a85ff4d2-753d/?fullscreen)
