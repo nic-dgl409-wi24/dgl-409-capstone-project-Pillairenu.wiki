@@ -19,6 +19,6 @@ RideConnect emerges as an innovative ridesharing application designed to address
 
 The application, features user registration, ride posting, booking, paying with points , searching rides, and user rating functionalities.Through RideConnect, users can easily find and book rides with drivers who are willing to share rides, thereby reducing the environmental and financial burdens associated with traditional transportation methods. By enhancing local transportation reliability and coverage, RideConnect seeks to bridge the gap in the current transportation ecosystem.
 
-![Untitled design](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/e5bcbe09-72f5-4aaa-9ebf-62bee5eecf5f)
+![project-main](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/3b924736-3ef4-43f5-941e-e2e3346fe8e9)
 _Project Image_
 # Process
