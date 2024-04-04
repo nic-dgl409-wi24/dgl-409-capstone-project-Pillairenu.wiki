@@ -8,3 +8,4 @@ I'm an ambitious and hardworking individual, striving to achieve excellence in b
 Connect with Me on [LinkedIn](https://www.linkedin.com/in/renu-gopinatha-pillai-053860272/).
 
 ![Renu-Pillai-Biography](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/16b46be5-4cdb-44ea-b455-9bdffc8e0a67)
+_Biography pic_
