@@ -9,3 +9,16 @@ Connect with Me on [LinkedIn](https://www.linkedin.com/in/renu-gopinatha-pillai-
 
 ![Renu-Pillai-Biography](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/16b46be5-4cdb-44ea-b455-9bdffc8e0a67)
 _Biography pic_
+
+# PROJECT SUMMARY
+
+### Project Title: RideConnect
+### Subtitle: Share, Save, Connect – Your Daily Commute Redefined!
+
+RideConnect emerges as an innovative ridesharing application designed to address the transportation challenges in the Comox Valley and Courtenay regions. Conceived during a BC Transit strike that significantly disrupted local commutes, this capstone project for the Digital Design and Development program offers a sustainable, community-driven alternative to conventional transportation options. 
+
+The application, features user registration, ride posting, booking, paying with points , searching rides, and user rating functionalities.Through RideConnect, users can easily find and book rides with drivers who are willing to share rides, thereby reducing the environmental and financial burdens associated with traditional transportation methods. By enhancing local transportation reliability and coverage, RideConnect seeks to bridge the gap in the current transportation ecosystem.
+
+![Untitled design](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/e5bcbe09-72f5-4aaa-9ebf-62bee5eecf5f)
+
+# Process
