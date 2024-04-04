@@ -31,6 +31,11 @@ Following the analysis, I gained a clear understanding of the users' needs. Usin
 ![user-story](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/63736d29-547e-449b-b9a3-219531a7c989)
 _userstory_
 
+Following the insightful analysis and user interviews, I moved on to construct a detailed sitemap for RideConnect, crucial for envisioning the app's structure and navigation. This sitemap aimed to ensure a user-friendly experience by logically organizing content and features to align with our users' expectations and needs.. It  defined key sections such as registration, ride posting, and searching, tailored to our main users: admins, drivers, and passengers. This step was instrumental in transitioning from conceptual understanding to practical design, serving as a blueprint for wireframing and further solidifying the foundation for the app's development, ensuring the interface would be intuitive and navigation seamless for all users.
+
+
+![Wireframessitemap](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/f9772a2b-d6c0-43cc-84b9-e713d05a70eb)
+
 Following this, my next move was to create wireframes for RideConnect, focusing on the organization of information and the layout of various design elements such as navigation menus, content sections, and imagery. My objective was to align the platform with modern standards, ensuring full responsiveness and accessibility across a range of devices. To this end, I crafted wireframes that showcased the adaptability of the interface for desktop, tablet, and mobile screens, illustrating how each page could be optimized for different device types.
 
 ![Wireframeswireframes](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/55595e82-0ed4-44db-b866-ac13db0ddb27)
