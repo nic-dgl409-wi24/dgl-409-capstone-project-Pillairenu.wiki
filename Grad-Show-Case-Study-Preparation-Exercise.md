@@ -37,7 +37,9 @@ Following this, my next move was to create wireframes for RideConnect, focusing 
 _wrireframes_
 
 Subsequently, I developed detailed mockups for RideConnect, catering to the unique functionalities required by  the three main user types: admin, driver, and passenger, using Adobe Xd. This step was essential for visualizing the specific features and user interface each role would interact with, bringing the conceptual aspects of the project to life.
-Check the Adobe Xd links below:
+
+Check the Adobe Xd Mockup links below:
+
 * [ADMIN FUNCTIONALITY](https://xd.adobe.com/view/d9bded12-9562-4da4-bcf0-fc8a2e9630c8-8cee/?fullscreen)
 * [DRIVER FUNCTIONALITY](https://xd.adobe.com/view/14affce4-0a70-46f3-8474-00b695a73e7a-41fc/?fullscreen)
 * [PASSENGER FUNCTIONALITY](https://xd.adobe.com/view/206e4ca5-858b-4785-ab78-c198a85ff4d2-753d/?fullscreen)
