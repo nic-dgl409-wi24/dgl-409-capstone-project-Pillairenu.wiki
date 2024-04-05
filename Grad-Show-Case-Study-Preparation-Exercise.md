@@ -37,6 +37,10 @@ Following the insightful analysis and user interviews, I moved on to construct a
 ![Wireframessitemap](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/f9772a2b-d6c0-43cc-84b9-e713d05a70eb)
 _sitemap_
 
+Next, I developed a moodboard, incorporating colors, typography, imagery, and various design elements to establish the visual language, style, and overall ambiance of RideConnect. This moodboard was pivotal in shaping the app’s aesthetic, ensuring that it resonates with the intended user experience 
+and feel.
+![Untitled design (1)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/b4421cdf-8ba6-427d-badd-ece5881f41af)
+_moodboard_
 Following this, my next move was to create wireframes for RideConnect, focusing on the organization of information and the layout of various design elements such as navigation menus, content sections, and imagery. My objective was to align the platform with modern standards, ensuring full responsiveness and accessibility across a range of devices. To this end, I crafted wireframes that showcased the adaptability of the interface for desktop, tablet, and mobile screens, illustrating how each page could be optimized for different device types.
 
 ![Wireframeswireframes](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/55595e82-0ed4-44db-b866-ac13db0ddb27)
