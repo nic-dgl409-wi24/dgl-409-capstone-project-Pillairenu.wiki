@@ -35,6 +35,7 @@ Following the insightful analysis and user interviews, I moved on to construct a
 
 
 ![Wireframessitemap](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/f9772a2b-d6c0-43cc-84b9-e713d05a70eb)
+_sitemap_
 
 Following this, my next move was to create wireframes for RideConnect, focusing on the organization of information and the layout of various design elements such as navigation menus, content sections, and imagery. My objective was to align the platform with modern standards, ensuring full responsiveness and accessibility across a range of devices. To this end, I crafted wireframes that showcased the adaptability of the interface for desktop, tablet, and mobile screens, illustrating how each page could be optimized for different device types.
 
