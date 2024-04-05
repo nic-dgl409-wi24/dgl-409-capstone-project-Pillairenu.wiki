@@ -43,6 +43,7 @@ and feel.
 ![Untitled design (2)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/ef1355ee-3de4-4f7e-a2a7-23117797d937)
 
 _moodboard_
+
 Following this, my next move was to create wireframes for RideConnect, focusing on the organization of information and the layout of various design elements such as navigation menus, content sections, and imagery. My objective was to align the platform with modern standards, ensuring full responsiveness and accessibility across a range of devices. To this end, I crafted wireframes that showcased the adaptability of the interface for desktop, tablet, and mobile screens, illustrating how each page could be optimized for different device types.
 
 ![Wireframeswireframes](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/55595e82-0ed4-44db-b866-ac13db0ddb27)
@@ -55,3 +56,10 @@ Check the Adobe Xd Mockup links below:
 * [ADMIN FUNCTIONALITY](https://xd.adobe.com/view/d9bded12-9562-4da4-bcf0-fc8a2e9630c8-8cee/?fullscreen)
 * [DRIVER FUNCTIONALITY](https://xd.adobe.com/view/14affce4-0a70-46f3-8474-00b695a73e7a-41fc/?fullscreen)
 * [PASSENGER FUNCTIONALITY](https://xd.adobe.com/view/206e4ca5-858b-4785-ab78-c198a85ff4d2-753d/?fullscreen)
+
+## Development Process:
+
+After dedicating weeks to researching, planning, and designing, the development phase of RideConnect began. Drawing upon my expertise in PHP, HTML, CSS, MySQL, and JavaScript, along with various JavaScript APIs integrations learned during my college studies, I made the decision to implement these technologies in the development of RideConnect. With the technology stack identified, the development journey of RideConnect officially began, setting the stage for translating design concepts into functional code. 
+
+![Wireframesprogramming](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/9b9e00c1-03c2-45af-a0b6-9c16bded1b28)
+_programminglanguage_
