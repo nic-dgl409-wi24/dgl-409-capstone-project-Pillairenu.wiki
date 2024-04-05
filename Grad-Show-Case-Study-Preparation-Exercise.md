@@ -28,11 +28,10 @@ _Project Image_
 In the design and research phase of RideConnect, first I started the project with an in-depth analysis to understand the specific transportation needs and challenges faced by our target audience. Then, I carried out a series of user interviews with my classmates, who were all affected by the bus strikes. These discussions were crucial, providing me with direct insights into the everyday transportation difficulties encountered by residents.
 Following the analysis, I gained a clear understanding of the users' needs. Using this data, I developed user stories, personas, and customer journey maps, to accurately represent and address the requirements identified.
 
-![user-story](https://github.com/nic-dgl409-wi24/dgl-409-capstone-pro
+![user-story](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/63736d29-547e-449b-b9a3-219531a7c989)
 _User story_
 
 ![user-persond-journey](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/cd70f3fb-f08f-429d-acf7-13679fe5fd7e)
-ject-Pillairenu/assets/113142647/63736d29-547e-449b-b9a3-219531a7c989)
 _User Persona & Customer Journey Map_
 
 Following the insightful analysis and user interviews, I moved on to construct a detailed sitemap for RideConnect, crucial for envisioning the app's structure and navigation. This sitemap aimed to ensure a user-friendly experience by logically organizing content and features to align with our users' expectations and needs.. It  defined key sections such as registration, ride posting, and searching, tailored to our main users: admins, drivers, and passengers. This step was instrumental in transitioning from conceptual understanding to practical design, serving as a blueprint for wireframing and further solidifying the foundation for the app's development, ensuring the interface would be intuitive and navigation seamless for all users.
