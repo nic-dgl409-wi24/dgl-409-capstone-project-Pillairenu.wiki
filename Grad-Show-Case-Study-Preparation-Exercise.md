@@ -78,7 +78,8 @@ In developing RideConnect, a comprehensive suite of features was meticulously im
 
 Following the successful deployment of RideConnect on cPanel, a meticulous testing process was initiated to ensure the application's seamless functionality and optimal user experience. This comprehensive testing regimen included QA testing to identify and fix any functional issues, UX testing aimed at enhancing user interaction, performance and speed testing to reduce loading times, and cross-device testing to confirm the app’s responsiveness on various devices. Also to gather detailed insights into user behavior and improve the application based on actual usage, user testing was also performed using Microsoft Clarity, providing invaluable feedback for refining RideConnect and ensuring it meets the high standards expected by its users.
 
-![microsoftclarity (3)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/328392c0-f13a-4754-89b3-98f58444c621)
+![microsoftclarity (1)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/072bccc9-8af3-40b2-be57-b57fe08ef4f8)
+
 _User testing-Microsoft Clarity_
 
 ![responsive](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/fffa1038-f062-4754-b34b-16370cd823f5)
