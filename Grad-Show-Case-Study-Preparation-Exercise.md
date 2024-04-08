@@ -22,7 +22,7 @@ The application, features user registration, ride posting, booking, paying with 
 ![project-main](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/3b924736-3ef4-43f5-941e-e2e3346fe8e9)
 _Project Image_
 
-Check out the [project](https://dgl409.rpillai.imgd.ca/dgl-409-capstone-project-Pillairenu/) and the [Github](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu).
+Check out the [Project](https://dgl409.rpillai.imgd.ca/dgl-409-capstone-project-Pillairenu/) and the [Github](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu).
 # Process
 
 ## Design and Research Process
