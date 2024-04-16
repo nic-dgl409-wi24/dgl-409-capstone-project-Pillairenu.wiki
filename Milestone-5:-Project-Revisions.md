@@ -120,17 +120,18 @@ _Microsoft Clarity Dashboard_
 
 ## Heatmaps
 
+_Screenshots:_
 
-![screenshot (51)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/d61d0146-d9e6-4efb-8775-35559aebe012)
+<kbd>![screenshot (51)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/d61d0146-d9e6-4efb-8775-35559aebe012)</kbd>
 
-![screenshot (53)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/d87df95f-989e-4397-95b6-79ee405b9edb)
+<kbd>![screenshot (53)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/d87df95f-989e-4397-95b6-79ee405b9edb)</kbd>
 
-![screenshot (54)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/89d4bb9c-4f5f-4e0d-bacb-9b25e0352edd)
+<kbd>![screenshot (54)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/89d4bb9c-4f5f-4e0d-bacb-9b25e0352edd)</kbd>
 
-![screenshot (55)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/74c2d6fa-c8a2-4973-bb09-f74efe0e0c79)
+<kbd>![screenshot (55)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/74c2d6fa-c8a2-4973-bb09-f74efe0e0c79)</kbd>
 
-![screenshot (59)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/c07f6fae-91a4-4642-bd87-a45f4c7c5a2a)
+<kbd>![screenshot (59)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/c07f6fae-91a4-4642-bd87-a45f4c7c5a2a)</kbd>
 
-![screenshot (57)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/be3f08dd-f5cd-424b-8b83-10d9a7083b73)
+<kbd>![screenshot (57)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/be3f08dd-f5cd-424b-8b83-10d9a7083b73)</kbd>
 
 
