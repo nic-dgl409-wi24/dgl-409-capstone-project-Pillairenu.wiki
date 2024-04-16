@@ -60,7 +60,12 @@ The key concept I implemented was file handling, specifically file uploading and
 * Used the stored file paths to dynamically generate URLs pointing to the files' location on the server.
 * Dynamically embedded files into web pages using appropriate HTML tags, ensuring users can view or download the files through their browser.
 
+**Screenshots:**
 
 
+![Screenshot 2024-04-15 192421](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/ae18961c-ddfa-47e1-a397-0dea94741b09)
+_Before Implementing file handling_
 
 
+![Screenshot 2024-04-15 214106](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/1315a6da-77d3-4b29-adf2-9b2bfb9d9da8)
+_ After Implementing file handling_
