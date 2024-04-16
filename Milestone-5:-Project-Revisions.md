@@ -63,8 +63,8 @@ The key concept I implemented was file handling, specifically file uploading and
 **Screenshots:**
 
 
-![Screenshot 2024-04-15 192421](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/ae18961c-ddfa-47e1-a397-0dea94741b09)
+<kbd>![Screenshot 2024-04-15 192421](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/ae18961c-ddfa-47e1-a397-0dea94741b09)</kbd>
 _Before Implementing file handling_
 
-![Screenshot 2024-04-15 203721](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/0abbfa1e-ad18-43a3-a8b7-7b78b7f3edd0)
+<kbd>![Screenshot 2024-04-15 203721](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/0abbfa1e-ad18-43a3-a8b7-7b78b7f3edd0)</kbd>
 _After Implementing file handling_
