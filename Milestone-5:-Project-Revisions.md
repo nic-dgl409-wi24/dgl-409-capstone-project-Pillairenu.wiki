@@ -38,7 +38,7 @@ RideConnect represents a transformative approach to local travel, offering a com
 
 The objective of Milestone 5 was to refine and enhance existing elements of the project based on feedback received during critiques, testing, and other sources. Despite receiving positive feedback indicating satisfaction with the project's quality, a decision was made to further improve the file handling and uploading functionality due to its significance for user interaction and overall usability.
 
-### Issue to be Resolved
+### Issue to be Resolved - Issue 1
 
 Identified a critical issue where uploaded files were not displaying correctly if not selected from the designated image folder in the project.
 
