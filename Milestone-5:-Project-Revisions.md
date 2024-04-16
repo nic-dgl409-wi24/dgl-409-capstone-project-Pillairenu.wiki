@@ -87,3 +87,30 @@ _Before changing css_
 
 ![Screenshot 2024-04-15 223417](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/ffeb8f0a-b241-44bc-8345-4f5d1c136d9e)
 _After changing css_
+
+
+### Issue-3
+
+Some of the user profile images displaying within the application are appearing stretched or distorted. This typically occurs when the aspect ratio of the images does not match the dimensions defined in the CSS, causing the browser to inappropriately scale the images to fit the designated space. This distortion not only affects the visual aesthetic of the application but can also impact user experience negatively.
+
+
+**Resolution:**
+To resolve the image distortion issue,I have used the CSS properties designed to preserve the image's aspect ratio and ensure it is displayed correctly within its container.
+
+* Object-Fit Property: The object-fit property has been utilized with the value cover to ensure that the image covers the area of the container without distortion, by maintaining its aspect ratio. If the aspect ratio does not match, the image will be clipped instead of being stretched.
+
+* Object-Position Property: The object-position property with the value center ensures that the image is centered within its container. This is particularly useful for images that do not fill the entire container, providing a more polished look.
+
+** Example Code**
+
+``CSS
+.user-info img.profile-pic {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;       /* Ensures the image covers the area without distortion */
+    object-position: center; /* Centers the image within the defined area */
+}
+
+``
+
