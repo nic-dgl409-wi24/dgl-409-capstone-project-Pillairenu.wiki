@@ -38,13 +38,13 @@ RideConnect represents a transformative approach to local travel, offering a com
 
 The objective of Milestone 5 was to refine and enhance existing elements of the project based on feedback received during critiques, testing, and other sources. Despite receiving positive feedback indicating satisfaction with the project's quality, a decision was made to further improve the file handling and uploading functionality due to its significance for user interaction and overall usability.
 
-### Issue to be Resolved - Issue 1
+### Issue-1
 
 Identified a critical issue where uploaded files were not displaying correctly if not selected from the designated image folder in the project.
 
-### Key Concepts Implemented:
+**Key Concepts Implemented:**
 
-The key concept I implemented was file handling, specifically file uploading and file displaying. 
+The key concept I implemented to resolve this issue was file handling, specifically file uploading and file displaying. 
 
 **File Uploading:**
 
@@ -70,4 +70,20 @@ _Before Implementing file handling_
 _After Implementing file handling_
 
 
-### Issue to be Resolved - Issue 2
+### Issue-2
+The ride list section in the find a ride section was found to be overlapping with the footer on the webpage. This created a visual clutter and impeded the user's ability to interact with the content effectively. The overlap was likely due to the list extending beyond the height of the viewport without proper accommodation for its dynamic size, leading to a breakdown in the intended layout structure.
+
+**Resolution Implementation:**
+
+To solve the issue of a ride list section overlapping or going over the footer, the solution implemented was to create a div that contains the list and assign it a min-height of 100vh and allowing the .main-content to grow with its content.
+
+* Min-height Setting: We have assigned a min-height of 100vh to the .main-content div. This ensures that the div will be at least as tall as the viewport height. If the content is longer, the div will expand accordingly without affecting the footer.
+
+**Screenshot:**
+
+<kbd>![Screenshot 2024-04-15 125224](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/1e0313bf-66d7-433c-ac94-4cfaba4ca315)</kbd>
+_Before changing css_
+
+
+![Screenshot 2024-04-15 223417](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/ffeb8f0a-b241-44bc-8345-4f5d1c136d9e)
+_After changing css_
