@@ -77,7 +77,7 @@ The ride list section in the find a ride section was found to be overlapping wit
 
 To solve the issue of a ride list section overlapping or going over the footer, the solution implemented was to create a div that contains the list and assign it a min-height of 100vh and allowing the .main-content to grow with its content.
 
-* Min-height Setting: We have assigned a min-height of 100vh to the .main-content div. This ensures that the div will be at least as tall as the viewport height. If the content is longer, the div will expand accordingly without affecting the footer.
+* Min-height Setting: I have assigned a min-height of 100vh to the .main-content div. This ensures that the div will be at least as tall as the viewport height. If the content is longer, the div will expand accordingly without affecting the footer.
 
 **Screenshots:**
 
