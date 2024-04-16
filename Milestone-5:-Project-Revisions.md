@@ -37,3 +37,30 @@ RideConnect represents a transformative approach to local travel, offering a com
 ## Project Revisions
 
 The objective of Milestone 5 was to refine and enhance existing elements of the project based on feedback received during critiques, testing, and other sources. Despite receiving positive feedback indicating satisfaction with the project's quality, a decision was made to further improve the file handling and uploading functionality due to its significance for user interaction and overall usability.
+
+### Issue to be Resolved
+
+Identified a critical issue where uploaded files were not displaying correctly if not selected from the designated image folder in the project.
+
+### Key Concepts Implemented:
+
+The key concept I implemented was file handling, specifically file uploading and file displaying. 
+
+**File Uploading:**
+
+* Implemented a file upload mechanism that allows users to select files from their local system.
+* Upon file upload, verified file properties such as type and size to ensure security and compatibility.
+* Implemented logic to rename files if necessary to prevent overwriting existing files and enhance file storage security.
+* Established a process to move uploaded files to a designated 'uploads' folder within the project's directory structure.
+* If the 'uploads' folder was not present, added functionality to create the folder with appropriate permissions before uploading files
+
+**File Displaying:**
+
+* After file upload, saved the renamed files' paths in the project's database.
+* Used the stored file paths to dynamically generate URLs pointing to the files' location on the server.
+* Dynamically embedded files into web pages using appropriate HTML tags, ensuring users can view or download the files through their browser.
+
+
+
+
+
