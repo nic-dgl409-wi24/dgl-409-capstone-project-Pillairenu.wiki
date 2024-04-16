@@ -79,7 +79,7 @@ To solve the issue of a ride list section overlapping or going over the footer, 
 
 * Min-height Setting: We have assigned a min-height of 100vh to the .main-content div. This ensures that the div will be at least as tall as the viewport height. If the content is longer, the div will expand accordingly without affecting the footer.
 
-**Screenshot:**
+**Screenshots:**
 
 <kbd>![Screenshot 2024-04-15 125224](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/1e0313bf-66d7-433c-ac94-4cfaba4ca315)</kbd>
 _Before changing css_
