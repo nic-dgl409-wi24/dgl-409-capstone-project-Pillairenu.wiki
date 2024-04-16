@@ -68,3 +68,6 @@ _Before Implementing file handling_
 
 <kbd>![Screenshot 2024-04-15 203721](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/0abbfa1e-ad18-43a3-a8b7-7b78b7f3edd0)</kbd>
 _After Implementing file handling_
+
+
+### Issue to be Resolved - Issue 2
