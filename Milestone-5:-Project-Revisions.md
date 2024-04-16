@@ -134,4 +134,4 @@ _Microsoft Clarity Dashboard_
 
 <kbd>![screenshot (57)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/be3f08dd-f5cd-424b-8b83-10d9a7083b73)</kbd>
 
-
+**Heatmap Analysis:**
