@@ -114,3 +114,4 @@ To resolve the image distortion issue,I have used the CSS properties designed to
 }
 ```
 
+### Collecting Interaction Data with Microsoft Clarity After Revision
