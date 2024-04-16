@@ -118,6 +118,19 @@ To resolve the image distortion issue,I have used the CSS properties designed to
 <kbd>![screenshot (50)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/8ee72a55-395a-4db6-893c-ed656a365eed)</kbd>
 _Microsoft Clarity Dashboard_
 
+## Heatmaps
 
+
+![screenshot (51)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/d61d0146-d9e6-4efb-8775-35559aebe012)
+
+![screenshot (53)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/d87df95f-989e-4397-95b6-79ee405b9edb)
+
+![screenshot (54)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/89d4bb9c-4f5f-4e0d-bacb-9b25e0352edd)
+
+![screenshot (55)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/74c2d6fa-c8a2-4973-bb09-f74efe0e0c79)
+
+![screenshot (59)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/c07f6fae-91a4-4642-bd87-a45f4c7c5a2a)
+
+![screenshot (57)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/be3f08dd-f5cd-424b-8b83-10d9a7083b73)
 
 
