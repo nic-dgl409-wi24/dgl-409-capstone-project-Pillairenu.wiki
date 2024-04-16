@@ -113,9 +113,9 @@ To resolve the image distortion issue,I have used the CSS properties designed to
     object-position: center; /* Centers the image within the defined area */
 }
 ```
-### Collecting Interaction Data with Microsoft Clarity After Revision
+## Collecting Interaction Data with Microsoft Clarity After Revision
 
-![screenshot (50)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/8ee72a55-395a-4db6-893c-ed656a365eed)
+<kbd>![screenshot (50)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/8ee72a55-395a-4db6-893c-ed656a365eed)</kbd>
 _Microsoft Clarity Dashboard_
 
 
