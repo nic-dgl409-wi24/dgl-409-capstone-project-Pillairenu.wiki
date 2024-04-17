@@ -118,6 +118,13 @@ To resolve the image distortion issue,I have used the CSS properties designed to
 <kbd>![screenshot (50)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/8ee72a55-395a-4db6-893c-ed656a365eed)</kbd>
 _Microsoft Clarity Dashboard_
 
+### Performance Score:
+**Score: 100/100**
+
+This perfect score indicates an exceptional user experience in terms of website speed and interactivity. With such a score, users are likely to experience minimal wait times, contributing to a positive perception of the website.
+
+### No JavaScript Errors:
+The dashboard indicates no JavaScript errors, which is indicative of robust technical performance. This lack of errors contributes to user trust and reduces the likelihood of user frustration due to technical issues.
 ### Heatmap Analysis
 
 **Screenshots:**
@@ -135,8 +142,7 @@ _Microsoft Clarity Dashboard_
 <kbd>![screenshot (57)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/be3f08dd-f5cd-424b-8b83-10d9a7083b73)</kbd>
 
 
-
-**User Behaviors**
+**Valuable insights from clarity**
 
 * General low engagement with content below the fold across pages.
 * Primary interactions include clicking on specific functions like "Driver", "Sign In", "Find a Ride", and filling out forms.
