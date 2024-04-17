@@ -114,10 +114,11 @@ To resolve the image distortion issue,I have used the CSS properties designed to
 }
 ```
 **Screenshots:**
+
 <kbd>![Screenshot 2024-04-16 214606](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/bf5485af-c19e-4b50-880e-15bbeeb973d5)</kbd>
 _Before_
 
-![Screenshot 2024-04-15 203721](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/01eeac59-f1c7-4eb6-9216-b56534c419d7)
+<kbd>![Screenshot 2024-04-15 203721](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/01eeac59-f1c7-4eb6-9216-b56534c419d7)</kbd>
 _After_
 
 ## Collecting Interaction Data with Microsoft Clarity After Revision
