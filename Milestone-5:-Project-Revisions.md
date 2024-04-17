@@ -102,7 +102,7 @@ To resolve the image distortion issue,I have used the CSS properties designed to
 
 * Object-Position Property: The object-position property with the value center ensures that the image is centered within its container. This is particularly useful for images that do not fill the entire container, providing a more polished look.
 
-**Example Code**
+**Code Implemented**
 
 ```
 .user-info img.profile-pic {
@@ -118,7 +118,7 @@ To resolve the image distortion issue,I have used the CSS properties designed to
 <kbd>![screenshot (50)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/8ee72a55-395a-4db6-893c-ed656a365eed)</kbd>
 _Microsoft Clarity Dashboard_
 
-### Heatmaps
+### Heatmap Analysis
 
 **Screenshots:**
 
@@ -134,4 +134,14 @@ _Microsoft Clarity Dashboard_
 
 <kbd>![screenshot (57)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Pillairenu/assets/113142647/be3f08dd-f5cd-424b-8b83-10d9a7083b73)</kbd>
 
-**Heatmap Analysis:**
+
+
+**User Behaviors**
+
+* General low engagement with content below the fold across pages.
+* Primary interactions include clicking on specific functions like "Driver", "Sign In", "Find a Ride", and filling out forms.
+* Notable first and last clicks often on elements like "Logout", "Sign In", and "Find a Ride".
+* Desktop users are the primary visitors; very limited or no interaction from tablet or mobile users.
+* Scrolling behavior varies, with some pages seeing more complete scroll-throughs than others.
+* Users often focused on functional elements (e.g., email fields, sign in, register links) over informational or ancillary links.
+
